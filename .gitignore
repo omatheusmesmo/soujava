@@ -1,0 +1,26 @@
+# Hugo output directory - generated on build
+public/
+
+# Hugo build lock
+.hugo_build.lock
+
+# WordPress files (from migration) - not needed for Hugo
+static/wp-includes/
+static/wp-content/plugins/
+static/wp-content/themes/
+static/wp-content/blocks/
+static/wp-content/wpo/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
