@@ -1,53 +1,52 @@
-# soujava-hugo
+# SouJava Blog
 
-Blog do SouJava migrated from WordPress para Hugo.
+Blog do SouJava migrated from Hugo to Quarkus Roq.
 
-## Instalação do Hugo
+## Running the application in dev mode
 
-### macOS
-```bash
-brew install hugo
+You can run your application in dev mode that enables live coding using:
+```shell script
+./mvnw compile quarkus:dev
 ```
 
-### Linux
-```bash
-sudo apt install hugo
-# ou
-sudo snap install hugo
+> **_NOTE:_**  Quarkus now ships with a Dev UI, which is available in dev mode only at http://localhost:8080/q/dev/.
+
+## Packaging and running the application
+
+The application can be packaged using:
+```shell script
+./mvnw package
+```
+It produces the `quarkus-run.jar` file in the `target/quarkus-app/` directory.
+Be aware that it’s not an _über-jar_ as the dependencies are copied into the `target/quarkus-app/lib/` directory.
+
+The application is now runnable using `java -jar target/quarkus-app/quarkus-run.jar`.
+
+If you want to build an _über-jar_, execute the following command:
+```shell script
+./mvnw package -Dquarkus.package.type=uber-jar
 ```
 
-### Windows
-```bash
-choco install hugo -y
+The application, packaged as an _über-jar_, is now runnable using `java -jar target/*-runner.jar`.
+
+## Creating a native executable
+
+You can create a native executable using: 
+```shell script
+./mvnw package -Dnative
 ```
 
-Consulte a [documentação oficial](https://gohugo.io/getting-started/installing/) para outras opções.
-
-## Desenvolvimento
-
-```bash
-hugo server
-# Site disponível em http://localhost:1313
+Or, if you don't have GraalVM installed, you can run the native executable build in a container using: 
+```shell script
+./mvnw package -Dnative -Dquarkus.native.container-build=true
 ```
 
-## Build para produção
+You can then execute your native executable with: `./target/roq-with-blog-1.0.0-SNAPSHOT-runner`
 
-```bash
-hugo
-# Output em public/
-```
+If you want to learn more about building native executables, please consult https://quarkus.io/guides/maven-tooling.
 
-## Estrutura
+## Related Guides
 
-```
-content/     # Posts e páginas (Markdown)
-layouts/     # Templates HTML
-static/      # Arquivos estáticos e imagens migradas
-archetypes/  # Templates para novos conteúdos
-```
+- Roq ([guide](https://iamroq.com/docs/)): Hello, world! I’m Roq — a fun little SSG (Static Site Generator) with a Java soul and Quarkus energy.
 
-## Nota
-
-- `public/` é gerado automaticamente - não commitar
-- Imagens do WordPress estão em `static/wp-content/uploads/`
-- Consulte `MIGRATION_GUIDE.md` para detalhes da migração
+## Provided Code

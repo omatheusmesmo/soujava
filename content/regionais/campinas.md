@@ -1,10 +1,8 @@
 ---
-title: "Campinas"
-date: 2015-04-16T13:21:17+00:00
-authors: []
-categories: []
+title: Campinas
+date: 2015-04-16
 tags: []
-featured_image: "/wp-content/uploads/2019/03/44302515982_c8dc5a2dcd_o-scaled.jpg"
+layout: :theme/page
 ---
 
 <div class="wp-block-image">

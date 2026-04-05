@@ -1,26 +1,46 @@
-# Hugo output directory - generated on build
-public/
+#Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+.flattened-pom.xml
 
-# Hugo build lock
-.hugo_build.lock
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
 
-# WordPress files (from migration) - not needed for Hugo
-static/wp-includes/
-static/wp-content/plugins/
-static/wp-content/themes/
-static/wp-content/blocks/
-static/wp-content/wpo/
+# IntelliJ
+.idea
+*.ipr
+*.iml
+*.iws
 
-# OS files
+# NetBeans
+nb-configuration.xml
+
+# Visual Studio Code
+.vscode
+.factorypath
+
+# OSX
 .DS_Store
-Thumbs.db
 
-# Editor directories
-.vscode/
-.idea/
+# Vim
 *.swp
 *.swo
-*~
 
-# Log files
-*.log
+# patch
+*.orig
+*.rej
+
+# Local environment
+.env
+
+# Plugin directory
+/.quarkus/cli/plugins/
+
+# Web Bundler
+node_modules/

@@ -1,10 +1,8 @@
 ---
-title: "Chamada de Trabalhos JustJava 2011"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: Chamada de Trabalhos JustJava 2011
+date: 2024-01-01
 tags: []
-featured_image: ""
+layout: :theme/page
 ---
 
 Está aberta a chamada de trabalhos para o <a href="http://justjava.com.br/">JustJava 2011</a>,  que será realizado em São Paulo, nos dias 13 e 14 de maio. O SouJava convida você a apresentar uma palestra ou caso de sucesso neste evento fundamental para  a comunidade Java nacional. Estamos buscando palestrantes brasileiros  que estejam utilizando a tecnologia Java em projetos inovadores e  desafiadores, dispostos a trazer aos participantes o melhor da  tecnologia Java e apresentar com segurança as últimas novidades.  Palestrantes  que possam ajudar o desenvolvedor profissional a formar  sua opinião sobre os acontecimentos ao redor da mais importante  tecnologia de desenvolvimento do planeta.<br>

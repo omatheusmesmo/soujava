@@ -1,10 +1,8 @@
 ---
-title: "História"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: História
+date: 2024-01-01
 tags: []
-featured_image: ""
+layout: :theme/page
 ---
 
 História resumida do SouJava, atividades, eventos, discussões, participação na comunidade internacional, etc.<br>

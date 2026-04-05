@@ -1,10 +1,8 @@
 ---
-title: "Conecte-se Conosco!"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: Conecte-se Conosco!
+date: 2024-01-01
 tags: []
-featured_image: ""
+layout: :theme/page
 ---
 
 <h3 class="wp-block-heading">O SOUJava está nas principais redes sociais! Faça parte de uma das maiores comunidades Java do mundo!</h3>

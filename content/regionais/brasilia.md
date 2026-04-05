@@ -1,10 +1,8 @@
 ---
-title: "Brasília"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: Brasília
+date: 2024-01-01
 tags: []
-featured_image: "/wp-content/uploads/2026/02/TDCSUMMITBSB2-550.jpg-1-scaled.jpeg"
+layout: :theme/page
 ---
 
 <p class="has-black-color has-text-color has-link-color has-regular-font-size wp-elements-ba0a5ac172a71a2efbf0893bf068d6e4">SouJava Brasília é parte do maior Java User Group (JUG) do mundo, e você pode ser parte desse grande grupo!!</p>

@@ -1,10 +1,8 @@
 ---
-title: "Formulário: Chamada de Trabalhos JustJava 2012"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: 'Formulário: Chamada de Trabalhos JustJava 2012'
+date: 2024-01-01
 tags: []
-featured_image: ""
+layout: :theme/page
 ---
 
 <strong>Inscrições e mais informações: <a title="Site do JustJava" href="http://justjava.com.br/" target="_blank" rel="noopener">http://justjava.com.br</a></strong><br>

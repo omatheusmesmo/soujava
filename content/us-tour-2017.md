@@ -1,10 +1,8 @@
 ---
-title: "US JUGs Tour 2017"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: US JUGs Tour 2017
+date: 2024-01-01
 tags: []
-featured_image: "/wp-content/uploads/2017/05/duke.png"
+layout: :theme/page
 ---
 
 <img decoding="async" class=" size-full wp-image-2938 aligncenter" src="/wp-content/uploads/2017/05/new2-1.png" alt="new2" width="1200" height="628"><br>

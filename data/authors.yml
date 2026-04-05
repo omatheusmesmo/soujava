@@ -1,0 +1,82 @@
+# Migrated from Hugo; add avatars and bios as needed.
+soujava:
+  name: "SouJava"
+  nickname: soujava
+  job: Comunidade Java
+  profile: "https://soujava.org.br"
+  avatar: "https://www.soujava.org.br/wp-content/uploads/2024/05/cropped-icon-192x192.png"
+  bio: |
+    Sociedade de Usuários da Tecnologia Java.
+
+adalberto-zanata:
+  name: "Adalberto Zanata"
+  nickname: adalberto-zanata
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Adalberto Zanata
+
+bruno-souza:
+  name: "Bruno Souza"
+  nickname: bruno-souza
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Bruno Souza
+
+elder-moraes:
+  name: "Elder Moraes"
+  nickname: elder-moraes
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Elder Moraes
+
+marcelo-de-castro:
+  name: "Marcelo de Castro"
+  nickname: marcelo-de-castro
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Marcelo de Castro
+
+otavio-santana:
+  name: "Otavio Santana"
+  nickname: otavio-santana
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Otavio Santana
+
+paula-santana:
+  name: "Paula Santana"
+  nickname: paula-santana
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Paula Santana
+
+rafael-del-nero:
+  name: "Rafael Del Nero"
+  nickname: rafael-del-nero
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Rafael Del Nero
+
+thomas-modeneis:
+  name: "Thomas Modeneis"
+  nickname: thomas-modeneis
+  job: ""
+  profile: ""
+  avatar: ""
+  bio: |
+    Thomas Modeneis
+

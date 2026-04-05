@@ -1,10 +1,8 @@
 ---
-title: "Grupo jDuchessBR"
-date: 2011-12-08T21:51:50+00:00
-authors: []
-categories: []
+title: Grupo jDuchessBR
+date: 2011-12-08
 tags: []
-featured_image: "/wp-content/uploads/2017/09/logo-jduchessbr-1.jpg"
+layout: :theme/page
 ---
 
 <div><img decoding="async" src="http://www.globalcode.com.br/img/logo_terceiros/jduchessbr-p.jpg" alt="" align="left"></div>

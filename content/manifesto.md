@@ -1,10 +1,8 @@
 ---
-title: "Manifesto: Desenvolvimento de Software no Governo"
-date: 2024-01-01T00:00:00+00:00
-authors: []
-categories: []
+title: 'Manifesto: Desenvolvimento de Software no Governo'
+date: 2024-01-01
 tags: []
-featured_image: ""
+layout: :theme/page
 ---
 
 Em 2002 o SouJava junto com diversos grupos de usuários brasileiros, publicou um manifesto em prol do desenvolvimento de software multiplataforma, baseado em padrões e que possuam implementações livres.<br>
