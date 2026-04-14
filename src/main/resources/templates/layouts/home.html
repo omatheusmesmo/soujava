@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{#if page.title}{page.title} - {/if}SOUJava</title>
+    <meta name="description" content="{page.description ?: 'Sociedade de Usuários da Tecnologia Java'}">
+    <link rel="stylesheet" href="/static/community.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                </a>
+            </div>
+            <nav class="nav-links">
+                {#for item in cdi:menu.items}
+                <a href="{item.path}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
+                    item.styleClass}class="{item.styleClass}" {/if}>{item.title}</a>
+                {/for}
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-logo">
+                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                </div>
+                <p class="hero-subtitle">A maior comunidade de usuários da tecnologia Java do Brasil. Venha fazer parte
+                    deste ecossistema, aprender e impulsionar sua carreira para o futuro.</p>
+                <div class="hero-actions">
+                    <a href="https://eu.soujava.org.br/" class="btn btn-primary btn-large">Associe-se Agora</a>
+                    <a href="https://app.heysummit.com/accounts/embeds/upcoming-talks/?h=9eZqnE9S"
+                        class="btn btn-secondary btn-large">Próximos Eventos</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features container">
+            <div class="feature-card">
+                <h3>Networking Exclusivo</h3>
+                <p>Conecte-se com especialistas, mentores e profissionais de destaque do cenário Java no Brasil e no
+                    mundo.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Eventos Premium</h3>
+                <p>Acesso antecipado e descontos exclusivos em workshops, meetups e na grande conferência anual.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Crescimento</h3>
+                <p>Guias, tutorias e um enorme repositório de conhecimento. Construa sua carreira sólida no ecossistema.
+                </p>
+            </div>
+        </section>
+
+        <div class="container page-content">
+            {page.content.raw}
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sociedade de Usuários da Tecnologia Java (SOUJava). Todos os direitos reservados. Fomentando
+                o ecossistema e apoiando desenvolvedores.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

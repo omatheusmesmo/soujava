@@ -2,7 +2,7 @@
 title: Eventos
 date: 2011-06-07
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <iframe src="https://app.heysummit.com/accounts/embeds/upcoming-events/?h=9eZqnE9S" id="hs-embed-upcomingevents-9eZqnE9S" width="100%" frameborder="0" scrolling="no" style="overflow: hidden;"></iframe> <script> window.addEventListener("DOMContentLoaded", (event) => { const iframe = document.getElementById("hs-embed-upcomingevents-9eZqnE9S"); window.addEventListener('message', function(event) { if (event.data.source !== 'hs-embed-upcomingevents-9eZqnE9S') return; if (event.data.height) { iframe.style.height = event.data.height + 'px'; } if (event.data.scrollToTop) { window.scrollTo({top: iframe.getBoundingClientRect().top, behavior: "smooth"}); } }, false); }); </script>

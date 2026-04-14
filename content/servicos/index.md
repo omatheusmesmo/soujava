@@ -2,7 +2,7 @@
 title: Serviços
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 Serviços que o SouJava presta a comunidade Java e Open Source.<br>

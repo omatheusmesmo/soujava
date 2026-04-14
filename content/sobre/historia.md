@@ -2,7 +2,7 @@
 title: História
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 História resumida do SouJava, atividades, eventos, discussões, participação na comunidade internacional, etc.<br>

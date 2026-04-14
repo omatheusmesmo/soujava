@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{#if page.title}{page.title} - {/if}SOUJava</title>
+    <meta name="description" content="{page.description ?: 'Sociedade de Usuários da Tecnologia Java'}">
+    <link rel="stylesheet" href="/static/community.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                </a>
+            </div>
+            <nav class="nav-links">
+                {#for item in cdi:menu.items}
+                <a href="{item.path}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
+                    item.styleClass}class="{item.styleClass}" {/if}>{item.title}</a>
+                {/for}
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container page-content">
+            {page.content.raw}
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sociedade de Usuários da Tecnologia Java (SOUJava). Todos os direitos reservados. Fomentando
+                o ecossistema e apoiando desenvolvedores.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

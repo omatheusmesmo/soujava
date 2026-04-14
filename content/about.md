@@ -1,7 +1,7 @@
 ---
 title: Sobre
 description: Sociedade de Usuários da Tecnologia Java
-layout: :theme/page
+layout: page
 ---
 
 <h2>SouJava – Sociedade de Usuários da Tecnolgia Java</h2>

@@ -2,7 +2,7 @@
 title: Regionais
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 JUGs associados ao SouJava de outras regiões do Brasil
