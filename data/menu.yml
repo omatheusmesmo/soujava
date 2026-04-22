@@ -1,6 +1,6 @@
 items:
   - title: "Blog"
-    path: "/"
+    path: "/posts"
     icon: "fa-regular fa-newspaper"
   - title: "Serviços"
     path: "/servicos"
