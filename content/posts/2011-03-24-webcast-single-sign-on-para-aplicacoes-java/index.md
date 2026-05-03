@@ -9,6 +9,7 @@ description: 'Single sign-on para Aplicações Java Palestrantes: Allan Foster, 
   https://globalcode.webex.com/globalcode/onstage/g.php?t=a&amp;d=663142593 password:
   soujava Agradecimentos à Globalcode pela infraestrutura OBS: palestra em inglês'
 tags: Reuniões
+layout: post
 ---
 
 <ul>

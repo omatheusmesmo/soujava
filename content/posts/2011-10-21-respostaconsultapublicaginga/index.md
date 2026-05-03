@@ -9,6 +9,7 @@ description: 'Ao MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA E COMÉRCIO EXTERIOR
   da Tecnologia Java, SouJava, entidade sem fins lucrativos que promove a profissionalização
   do desenvolvedor de software no Brasil, vem por meio dessa'
 tags: consultaPublica, ginga, SouJava
+layout: post
 ---
 
 Ao<br>

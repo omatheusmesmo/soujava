@@ -9,6 +9,7 @@ description: O Cassandra é um banco de dados NOSQL orientado à família de col
   e hoje vem sendo usado intensamente por empresas dos mais variados portes, tais
   como Netflix, Twitter, Instagram, HP, IBM, dentre muitas outras . Um fator importa
 tags: cassandra, comunidade, encontro técnico, soujava, Eventos, Reuniões, SouJava
+layout: post
 ---
 
 <div class="separator" style="clear:both;text-align:center;"></div>

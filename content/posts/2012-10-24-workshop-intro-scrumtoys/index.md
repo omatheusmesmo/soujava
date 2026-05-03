@@ -9,6 +9,7 @@ description: Nesta quinta-feira (25/10) a partir das 19:30 acontecerá um worksh
   à ferramenta NetBeans para demonstração das diversas funcionalidades do JSF . O
   workshop é parte da iniciativa Adopt a JSR promovida pelo SouJava , e ao long
 tags: jsf, scrumtoys, workshop, Eventos
+layout: post
 ---
 
 Nesta quinta-feira (25/10) a partir das 19:30 acontecerá um workshop, via web, de introdução ao projeto <a title="Scrum Toys - The JSF 2.0 Complete Sample Application" href="http://netbeans.org/kb/samples/scrum-toys.html" target="_blank" rel="noopener">ScrumToys</a>, este projeto é uma pequena aplicação Web implementada com os recursos do JavaServer Faces 2.0 do <strong>Java EE 6</strong> que foi incorporada à ferramenta NetBeans para demonstração das diversas funcionalidades do <strong>JSF</strong>.<br>

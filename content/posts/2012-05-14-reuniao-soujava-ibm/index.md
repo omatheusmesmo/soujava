@@ -9,6 +9,7 @@ description: Nesta semana teremos o JustJava e a presença dos membros do JCP Ex
   e apresentação das JSRs do projeto Adopt a JSR (novidades e estado atual). Nas palestras
   técnicas teremos também as novidades do Java SE 7, a nova versão do We
 tags: Reuniões, SouJava
+layout: post
 ---
 
 Nesta semana teremos o <a title="Site do JustJava" href="http://justjava.soujava.org.br/" target="_blank" rel="noopener">JustJava</a> e a presença dos membros do JCP Executive Committee no Brasil, para uma reunião presencial.<br>

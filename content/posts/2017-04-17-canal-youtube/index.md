@@ -9,6 +9,7 @@ description: 'Manja de Java? Então diz aí: o que as tecnologias Docker, JavaEE
   tem implementações open source ( ) Teremos palestras de todas elas no Canal do SouJava
   ( ) Todas as opções anteriores Você não pode perder! No novo Canal do SouJava n'
 tags: CasperJS, CDI, Certificação, docker, Spring, encontro técnico, Eventos, SouJava
+layout: post
 ---
 
 <span style="font-weight:400;">Manja de Java? Então diz aí: o que as tecnologias Docker, JavaEE, Spring e CDI tem em comum?</span><br>

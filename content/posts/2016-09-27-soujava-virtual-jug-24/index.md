@@ -10,6 +10,7 @@ description: VJUG O JUG Virtual, o VJUG , montou uma conferência bem legal cujo
   como esse, o SouJava e a comunidade brasileira não pode ficar de fora. O evento
   terá co
 tags: java 9, MicroProfile, vjug, Java, SouJava
+layout: post
 ---
 
 <figure style="width: 100px" class="wp-caption aligncenter"><img decoding="async" class="size-medium" src="https://virtualjug.com/wp-content/uploads/sites/2/2014/04/Vjug-small.png" alt="VJUG" width="100" height="61"><figcaption class="wp-caption-text">VJUG</figcaption></figure><br>

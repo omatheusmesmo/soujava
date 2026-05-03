@@ -9,6 +9,7 @@ description: Se você tem interesse em saber como funciona o JCP, ou participa d
   discutir assuntos relacionados a padronizações, andamento das JSRs, e sobre a própria
   organização. A próxima reunião será aberta ao público e em sua pauta con
 tags: AdoptAJSR, jcp, JCP, Reuniões
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/06/20140606-reuniao-jcp.png"><img decoding="async" class="alignnone size-full wp-image-1493" src="/wp-content/uploads/2014/06/20140606-reuniao-jcp.png" alt="20140606-reuniao-jcp" width="630" height="300" srcset="/wp-content/uploads/2014/06/20140606-reuniao-jcp.png 630w, /wp-content/uploads/2014/06/20140606-reuniao-jcp-300x143.png 300w" sizes="(max-width: 630px) 100vw, 630px"></a><br>

@@ -10,6 +10,7 @@ description: No próximo encontro técnico do SouJava teremos a participação d
   geral sobre Cloud Computing falará sobre Bluemix e Watson. Uma superoportunidade
   d
 tags: encontro técnico
+layout: post
 ---
 
 <p lang="pt-BR"><img decoding="async" class="aligncenter wp-image-1557 size-full" src="/wp-content/uploads/2015/04/encotro_soujava_ibm-1.jpg" alt="encotro_soujava_ibm" width="600" height="315"></p>

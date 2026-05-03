@@ -9,6 +9,7 @@ description: Neste ano, mais precisamente nos dias 26 e 27 de Agosto de 2011 , o
   empresas de desenvolvimento de software ou de treinamento profissional, este evento
   gratuito tem como objetivo fortalecer a comunidade de desenvolvedores de softwa
 tags: DiaDeJava, Eventos
+layout: post
 ---
 
 Neste ano, mais precisamente nos dias <strong>26 e 27 de Agosto de 2011</strong>, ocorrerá a 10ª. edição do <strong><a title="Site do evento" href="http://www2.dc.ufscar.br/diadejava/" target="_blank" rel="noopener">É Dia de Java</a></strong>, evento organizado pelo <a title="Sobre o SouJava" href="/sobre/">SouJava</a> juntamente com a <a title="Departamento de Computação da UFSCAR" href="http://www.dc.ufscar.br/" target="_blank" rel="noopener">Universidade Federal de São Carlos</a>.<br>

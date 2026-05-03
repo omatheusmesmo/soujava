@@ -9,6 +9,7 @@ description: 'Hello pessoal, Aviso: JCP EC Public Meeting Hoje as 12:00 (Meio di
   EC Meeting Date: Tuesday, June 11, 2013 Time: 8:00 am, Pacific Daylight Time (San
   Francisco, GMT-07:00) Meeting Number: 800 896 687 Meeting Password: 2345 —————————'
 tags: SouJava
+layout: post
 ---
 
 Hello pessoal,<br>

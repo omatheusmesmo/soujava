@@ -9,6 +9,7 @@ description: O time do GlassFish está pedindo ajuda para a elaboração do nova
   todo mundo. As diretrizes para elaboração da camiseta são simples, basta escolher
   uma cor para a camiseta e duas para a estampa , incluir o logo do Glassfish ( E
 tags: GlassFish, t-shirt, SouJava
+layout: post
 ---
 
 O time do GlassFish está <a title="Help Design GlassFish T-shirt ?  By @arungupta" href="https://blogs.oracle.com/theaquarium/entry/help_design_glassfish_t_shirt" target="_blank" rel="noopener">pedindo ajuda</a> para a elaboração do nova camiseta da comunidade. Aproveite a criatividade e bom humor tipicamente brasileiro, e ajude a criar a nova camiseta, que será lançada no JavaOne 2012 e será distribuída por todo mundo.<br>

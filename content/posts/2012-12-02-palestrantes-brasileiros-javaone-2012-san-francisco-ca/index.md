@@ -9,6 +9,7 @@ description: As Vesperas do JavaOne Brasil, o SouJava gostaria de recordar os pa
   nosso Muito Obrigado. Aproveito para recordar uma mensagem que simboliza essa batalha
   dia a dia para manter o espirito da comunidade, que nao deixa a peteca ca
 tags: JavaOne, SouJava
+layout: post
 ---
 
 As Vesperas do JavaOne Brasil, o SouJava gostaria de recordar os palestrantes que estiveram no JavaOne 2012 em Sao Francisco. A todos os que estiveram presentes e ajudaram a valorizar ainda mais a nossa comunidade que nao para de crescer, o nosso Muito Obrigado.<br>

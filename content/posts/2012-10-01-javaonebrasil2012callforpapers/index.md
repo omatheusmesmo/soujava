@@ -10,6 +10,7 @@ description: 'O JavaOne Latin America 2012 (Java One Brasil) será realizado ent
   sua palestra, pois o Call for Pappers será finalizado no dia 12/10/2012. No ano
   passado'
 tags: call4papers, javaone, Eventos, JavaOne
+layout: post
 ---
 
 <a href="/wp-content/uploads/2012/10/javaone.jpg"><img decoding="async" class="alignright  wp-image-815" title="Java One 2012" src="/wp-content/uploads/2012/10/javaone.jpg" alt="Java One 2012: Meet the Future of Java" width="264" height="165"></a>O <a title="Página do Evento" href="http://www.oracle.com/javaone/lad-pt/home/index.html" target="_blank" rel="noopener">JavaOne Latin America 2012</a> (Java One Brasil) será realizado entre os dias 4 e 6 de dezembro em São Paulo de 2012 no Transamérica Expo Center com os seguintes temas:

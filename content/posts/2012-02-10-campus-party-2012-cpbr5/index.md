@@ -10,6 +10,7 @@ description: 'Campus Party – 5 anos unindo talentos, criando o futuro !! Campu
   também conhecida como “Terra da Garoa”, São Paulo presenteia o mundo com o evento
   C'
 tags: SouJava
+layout: post
 ---
 
 Campus Party – 5 anos unindo talentos, criando o futuro !!<br>

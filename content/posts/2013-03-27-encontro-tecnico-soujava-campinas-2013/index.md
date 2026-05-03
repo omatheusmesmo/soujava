@@ -10,6 +10,7 @@ description: 'Evento: Encontro Técnico SouJava Campinas Local: Global Code Camp
   para facilitar o seu dia a dia com desenvolvimento Android serão apresentadas, tais
   como'
 tags: Eventos
+layout: post
 ---
 
 <strong>Evento:</strong> Encontro Técnico SouJava Campinas<br>

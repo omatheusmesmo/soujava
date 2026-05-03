@@ -9,6 +9,7 @@ description: 'O próximo encontro técnico do SouJava é Hoje e será online 19:
   Cunha e Roberto Cortez para falar sobre o Apache TomEE (se pronuncia “Tommy”). Um
   projeto coordenado pela comunidade OpenEJB, resultado da fusão do popular cont'
 tags: encontro técnico, Reuniões
+layout: post
 ---
 
 O próximo encontro técnico do SouJava é Hoje e será online 19:30 BRT (Rio de Janeiro, Sao Paulo, GMT -2).<br>

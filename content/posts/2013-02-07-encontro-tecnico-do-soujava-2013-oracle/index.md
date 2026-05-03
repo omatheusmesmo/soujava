@@ -9,6 +9,7 @@ description: 'Mais um encontro do grupo SouJava nesse ano dessa vez será na Ora
   21 de fevereiro Horário: 19:00 WebCast: http://goo.gl/laOPO Inscrições: http://goo.gl/2bRz6
   Palestra #1 Título: A simplicidade do JMS 2.0 Descrição: A plataforma Jav'
 tags: Eventos, Java, Reuniões, SouJava
+layout: post
 ---
 
 Mais um encontro do grupo SouJava nesse ano dessa vez será na Oracle, o evento será gratuito e haverá WebCast para todo o Brasil.<br>

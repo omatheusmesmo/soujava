@@ -9,6 +9,7 @@ description: 'Local: Av. Bernardino de Campos, 327 cj. 22 – Paraíso ( mapa ) 
   Seu time esta desenvolvendo aplicacoes JavaEE com todas as facilidades, inclusive
   integrando com Maven, o que te permite facilmente incorporar novas bibilotecas '
 tags: Eventos
+layout: post
 ---
 
 <b>Local: </b>Av. Bernardino de Campos, 327 cj. 22 – Paraíso (<a title="Mapa da IBM" href="https://maps.google.com/maps?q=globalcode&amp;ll=-23.573953,-46.642053&amp;spn=0.002102,0.004128&amp;hq=globalcode&amp;t=m&amp;z=19" target="_blank" rel="noopener">mapa</a>)<br>

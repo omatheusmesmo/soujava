@@ -10,6 +10,7 @@ description: 'Em alguns meses, as novas atualizações de Java e Java EE estarã
   Em um evento fantástico você terá informação exclusiva e acesso a algun'
 tags: diana, java, java 9, java ee8, jnosql, adopt a jsr, encontro técnico, Eventos,
   Java, SouJava
+layout: post
 ---
 
 <img decoding="async" class="alignnone size-medium" src="https://s3-sa-east-1.amazonaws.com/thedevconf/2017/img/cover/coordenadores-poa-2016.jpg" width="900" height="434"><br>

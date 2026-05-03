@@ -9,6 +9,7 @@ description: 'O Java 8 já está disponível , e para comemorar, no dia 25 de ma
   evento: Aqui Fonte: Clique Aqui Também haverá a festa de lançamento pela equipe
   do SOUJava no mesmo dia, as 19 horas. O evento ocorrerá presencialmente na G'
 tags: comunidade, java, java8, openjdk, encontro técnico, Eventos
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/03/lancamento-java8-topo-post-630x170-1.png"><img decoding="async" class="alignnone size-full wp-image-1387" src="/wp-content/uploads/2014/03/lancamento-java8-topo-post-630x170-1.png" alt="lancamento-java8-topo-post-630x170" width="630" height="170" srcset="/wp-content/uploads/2014/03/lancamento-java8-topo-post-630x170-1.png 630w, /wp-content/uploads/2014/03/lancamento-java8-topo-post-630x170-1-300x81.png 300w" sizes="(max-width: 630px) 100vw, 630px"></a><br>

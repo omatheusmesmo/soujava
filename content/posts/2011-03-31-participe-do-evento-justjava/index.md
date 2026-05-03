@@ -9,6 +9,7 @@ description: 'O JustJava, o evento Java da Comunidade Brasileira está chegando,
   : SENAC – CAMPUS SANTO AMARO Avenida Engenheiro Eusébio Stevaux, no. 823 São Paulo
   – SP Incrições : justjava.com.br Online : www.voit.com.br/justjavaaovivo Internaciona'
 tags: Eventos
+layout: post
 ---
 
 O JustJava, o evento Java da Comunidade Brasileira está chegando, e você, Profissional Java Brasileiro, tem várias oportunidades de participar!

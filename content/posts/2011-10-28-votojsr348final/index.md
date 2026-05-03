@@ -9,6 +9,7 @@ description: 'No último dia 14, o SouJava participou da votação do “Final R
   na evolução do JCP. O voto final do SouJava destaca a importância da abertura e
   transparência nas discussões do JCP, conforme segue: “A JSR-348 baseia-se na experiência'
 tags: jcp, jsr, JCP
+layout: post
 ---
 
 No último dia 14, o SouJava participou da votação do <em>“Final Release”</em> da <a title="JSR #348: Towards a new version of the Java Community Process" href="http://jcp.org/en/jsr/summary?id=348" target="_blank" rel="noopener">JSR #348: Towards a new version of the Java Community Process</a> mantendo linha adotada na <a title="SouJava vota na JSR #348 [Public Review]" href="/2011/09/22/votojsr348/" target="_blank" rel="noopener">votação da <em>“Public Review”</em></a> que  considerou esta JSR, um passo importante na evolução do JCP.<br>

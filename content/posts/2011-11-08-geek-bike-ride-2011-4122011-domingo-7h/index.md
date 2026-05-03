@@ -10,6 +10,7 @@ description: Que tal encontrar com vários gurus internacionais de Java para um 
   no dia 4/12/2011! Este passeio de bicicleta ocorrerá no fim de semana anterior ao
   J
 tags: Eventos, Java, Reuniões, SouJava
+layout: post
 ---
 
 Que tal encontrar com vários gurus internacionais de Java para um passeio de bicicleta descontraído? Que tal bater papo com pessoas que você só encontra em uma sala de conferência? Que tal conhecer outros desenvolvedores Java como você em um ambiente diferente?<br>

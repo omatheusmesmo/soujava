@@ -10,6 +10,7 @@ description: 'Nesses últimos dias estamos divulgando o maior Tour de JUGs , Jav
   Chin além do Bruno Borges e Otávio Santana . Data: 3 de Julho Local: Oracle São
   Pa'
 tags: 20anos, cloud, java, java20anos, java8, oracle, Java, JCP, SouJava
+layout: post
 ---
 
 <img decoding="async" src="https://community.oracle.com/resources/statics/5330780/mapa+oficial.jpg" alt="20 anos de Java" width="580" height="580"><br>

@@ -9,6 +9,7 @@ description: 'O prazo para a submissão de trabalhos para o JustJava 2012 foi pr
   Java no Brasil, que será realizado nos dias 18 e 19 de maio, enviando sua submissão
   de palestras, debates ou mini palestras nos macro temas: Core Java, Enterp'
 tags: Eventos, JustJava
+layout: post
 ---
 
 O prazo para a submissão de trabalhos para o <a title="Página do Just Java no SouJava.org.br" href="/eventos/justjava-2012/">JustJava 2012</a> foi prorrogado para <strong>dia </strong><strong>7 de março</strong>.<br>

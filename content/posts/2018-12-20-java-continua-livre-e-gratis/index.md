@@ -10,6 +10,7 @@ description: Com as mudanças recentes na distribuição e suporte da JDK da Ora
   vários vendedores para serem considerados. Esse documento tem uma versão curta e
   uma ve
 tags: adopt a jsr, Java, JCP, SouJava
+layout: post
 ---
 
 Com as mudanças recentes na distribuição e suporte da JDK da Oracle, há uma incerteza sobre os direitos de utilizar a JDK Oracle x builds do OpenJDK da Oracle x builds do OpenJDK de outros provedores. Também há considerações sobre atualizações gratuitas, e (novos e existentes) modelos de suporte disponíveis por vários vendedores para serem considerados. Esse documento tem uma <a href="https://docs.google.com/document/d/1qKmU9Jfa3exLMYkgaERbzntGhmpYGf5V7pPcgKj03ds/edit#heading=h.sw5vtg4mh4gn">versão curta</a> e uma <a href="https://docs.google.com/document/d/1qKmU9Jfa3exLMYkgaERbzntGhmpYGf5V7pPcgKj03ds/edit#heading=h.juf8rwtmbgo">versão muito mais longa</a> com todos os detalhes.

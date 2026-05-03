@@ -9,6 +9,7 @@ description: O time de avaliadores do JustJava está nesse momento trabalhando p
   mas já é possível escolher algumas palestras, para dar um gostinho do que vem por
   ai! O JustJava acontecerá em São Paulo, nos dias 13 e 14 de maio. Veja mais detalhe
 tags: JustJava, Eventos
+layout: post
 ---
 
 O time de avaliadores do JustJava está nesse momento trabalhando para escolher as melhores palestras para o evento e montar o conteúdo do evento, voltado para desenvolvedores profissionais.<br>

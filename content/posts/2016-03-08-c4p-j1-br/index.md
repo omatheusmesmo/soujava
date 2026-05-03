@@ -9,6 +9,7 @@ description: 'Está aberto o C4P, chamada de trabalhos, para o JavaOne Latin Ame
   Languages Java and Server-Side Development Java, Big Data, and the Cloud Java and
   Devices Java Development Tools Java, DevOps, and Methodologies Informações'
 tags: comunidade, j1br, javaone, javaone Latin America, Eventos, Java, JavaOne, SouJava
+layout: post
 ---
 
  

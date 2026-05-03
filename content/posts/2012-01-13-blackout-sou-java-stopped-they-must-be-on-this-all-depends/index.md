@@ -10,6 +10,7 @@ description: 'A Liberdade de expressão, a inovação tecnológica e as oportuni
   para este fato iminente que está prestes a abalar a sociedade e a internet como
   a '
 tags: Blackout, Eventos, SouJava
+layout: post
 ---
 
 A Liberdade de expressão, a inovação tecnológica e as oportunidades econômicas que a internet proporciona estão em perigo. O congresso americano está considerando mudar radicalmente as leis da internet e acabar com diversos sites que você está acostumado a usar diariamente. Especialistas de todo o mundo tem alertado para este fato iminente que está prestes a abalar a sociedade e a internet como a conhecemos hoje. Se não fizermos nada, o Congresso Americano irá aprovar o projeto de lei Protect IP Act no Senado ou o Stop Online Piracy Act, esses projetos pretendem censurar e calar de vez a internet.<br>

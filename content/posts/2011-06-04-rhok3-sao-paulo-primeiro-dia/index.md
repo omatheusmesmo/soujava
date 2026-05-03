@@ -9,6 +9,7 @@ description: RHoK#3 Sao Paulo, 4 de Junho de 2011, O SouJava faz a cobertura do 
   e janta. Para relaxar existem diversos puffs localizados ao redor das salas. O Evento
   comecou as 9h da manha de hoje e desde entao estao sendo desenvolvidas d
 tags: RHoK
+layout: post
 ---
 
 RHoK#3<br>

@@ -9,6 +9,7 @@ description: 'Neste ano o Java completa 25 anos, um quarto de um século, e cont
   número de frameworks, não possuir vendor lock-in, dentre outras milhares de razões.
   Umas das características mais forte, certamente, é a comunidade. E para c'
 tags: jakarta, jakarta ee, java, java 25 anos, Spring, Eventos, SouJava
+layout: post
 ---
 
 Neste ano o Java completa 25 anos, um quarto de um século, e continua sendo a linguagem mais popular das últimas décadas. Existem vários fatores que levaram o Java a conseguir esse resultado: a maturidade da plataforma, performance, um grande número de frameworks, não possuir vendor lock-in, dentre outras milhares de razões. Umas das características mais forte, certamente, é a comunidade. E para celebrar esses 25 anos nada mais justo que a maior comunidade Java do mundo, o SouJava, contribua nessa celebração. 

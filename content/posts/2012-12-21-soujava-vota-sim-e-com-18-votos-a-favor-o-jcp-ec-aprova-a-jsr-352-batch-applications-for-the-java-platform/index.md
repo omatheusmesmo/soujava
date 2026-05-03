@@ -10,6 +10,7 @@ description: 'Terca-Feira 18 de Dezembro de 2012 – A Sociedade de Usuarios da 
   versao inicial nao respeita a padronizacao seguida por outras especificacoes no
   que diz respeito a Anotacoes Java, devido a este fato, a par da situacao o Spec '
 tags: 'adopt a jsr, AdoptAJSR, jcp, JSR #352, soujava, JCP, SouJava'
+layout: post
 ---
 
 Terca-Feira 18 de Dezembro de 2012 – A Sociedade de Usuarios da Tecnologia Java – SouJava vota sim e juntamente com outros 17 votos em favor aprova a JSR #352 Batch Applications for the Java Platform.<br>

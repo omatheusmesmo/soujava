@@ -10,6 +10,7 @@ description: Essa semana, o SouJava está participando de muitas atividades no T
   quarta a domingo (de 10 a 14 de julho), na Universidade Anhambi-Morumbi. O conteú
 tags: alm, cloud, eventos, java, open source, tdc, tdc2013, tvdigital, Eventos, Java,
   SouJava
+layout: post
 ---
 
 Essa semana, o SouJava está participando de muitas atividades no TDC-2013 em São Paulo. Convidamos a todos os desenvolvedores Java a se inscrever nas trilhas que estamos ajudando. Estamos trabalhando para trazer conteúdo relevante para a sua carreira e seus projetos Java!

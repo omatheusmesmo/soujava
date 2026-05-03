@@ -9,6 +9,7 @@ description: 'A comunidade brasileira tem mais um motivo para se orgulhar: Danie
   são dados para projetos inovadores e que apresentam resultados valiosos para a comunidade
   Java. O Apache TomEE foi criado por David Blevins com a ideia de agregar '
 tags: award, javaEE, tomee, SouJava
+layout: post
 ---
 
 <img decoding="async" class="aligncenter" src="http://tomee.apache.org/resources/images/feather-logo.png" alt="" width="498" height="149"><br>

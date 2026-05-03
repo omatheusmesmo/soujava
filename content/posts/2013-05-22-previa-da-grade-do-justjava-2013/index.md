@@ -9,6 +9,7 @@ description: 'O JustJava tem sido, desde o ano 2000, o principal evento independ
   – Sucesu-SP, o JustJava trazendo sempre os últimos acontecimentos e tendências da
   tecnologia Java. O evento inclui conteúdo e palestrantes nacionais e '
 tags: Eventos, Reuniões, SouJava
+layout: post
 ---
 
 <p lang="pt-BR">

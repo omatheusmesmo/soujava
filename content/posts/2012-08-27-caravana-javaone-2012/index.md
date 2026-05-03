@@ -9,6 +9,7 @@ description: O SouJava e BrasilJugs estão colhendo informações sobre os brasi
   da lista do SouJava ( [email protected] ) sobre o JavaOne, então envie um e-mail
   para [email protected] com o assunto subscribe javaone e inscreva-se. Partic
 tags: SouJava
+layout: post
 ---
 
 O SouJava e BrasilJugs estão colhendo informações sobre os brasileiros que vão participar do <a title="Página do evento" href="http://www.oracle.com/javaone/index.html" target="_blank" rel="noopener">JavaOne 2012 em São Francisco</a>, que ocorre de 30 de Setembro a 4 de Outubro, para realização da Caravana 2012 para o evento.<br>

@@ -10,6 +10,7 @@ description: Na próxima quita-feira, dia 24/novembro, o SouJava realizará uma 
   de alguns brazucas, e também será apresentado um pouco do que foi visto por lá.
   Faça
 tags: Java, Reuniões
+layout: post
 ---
 
 Na próxima quita-feira, dia 24/novembro, o SouJava realizará uma reunião com algumas das pessoas que foram ao <a title="Site do evento" href="http://www.oracle.com/javaone/index.html" target="_blank" rel="noopener">JavaOne</a> em São Francisco em Setembro, com o intuito de apresentar  o melhor que foi visto por lá.<br>

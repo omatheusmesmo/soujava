@@ -9,6 +9,7 @@ description: 'QCon São Paulo: 50+ Palestras e Ecossistema Java em Destaque O QC
   é um dos pilares. Serão mais de 50 palestras incluindo cinco keynotes internacionais.
   Membros do SouJava têm descontos especiais (confira no final)! O evento c'
 tags: cassandra, comunidade, java, qcon, Java, SouJava
+layout: post
 ---
 
 <table style="text-align:left;border-collapse:collapse;" width="600" border="0" cellspacing="0" cellpadding="0" align="center">

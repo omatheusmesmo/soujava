@@ -9,6 +9,7 @@ description: James Gosling, o Pai do Java, fala sobre seu novo projeto no Google
   new project on Google in details. Follow up on youtube for 10 mins of his speech
   on JavaOne 2012 – San Francisco. [youtube http://www.youtube.com/watch?v=DXsELLdmd
 tags: JavaOne
+layout: post
 ---
 
 James Gosling, o Pai do Java, fala sobre seu novo projeto no Google em detalhes.<br>

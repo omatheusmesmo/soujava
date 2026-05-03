@@ -9,6 +9,7 @@ description: 'Data: 25 de junho horário: 18:30 Local: Av. Dr. Chucri Zaidan, 94
   Luiz Carlos Berrini. Próximo à estação de trem Morumbi Inscrições: http://goo.gl/5qJKo
   WebCast: http://goo.gl/QVHEu 1 – Coffe-break 2 – Título: Como JavaFX e Ultrabook'
 tags: Eventos, Java, Reuniões, SouJava
+layout: post
 ---
 
 <p lang="en-US"><span style="color:#000000;"><span style="font-family:Arial, sans-serif;"><span style="font-size:medium;"><b>Data: </b>25 de junho</span></span></span></p>

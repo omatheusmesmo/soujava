@@ -9,6 +9,7 @@ description: A Red Hat, fornecedora líder mundial de soluções de código aber
   . A JBoss Users&amp;Developers Conference é um evento de porte internacional feito
   “Por Desenvolvedores, Para Desenvolvedores” e que reunirá a comunidade e
 tags: SouJava
+layout: post
 ---
 
 <p class="western" lang="en-US" align="justify"><strong><span style="font-family:Arial, serif;"><span lang="pt-PT">A Red Hat, fornecedora líder mundial de soluções de código aberto, anuncia a abertura das chamadas de trabalho para a segunda edição da Jboss Users&amp;Developers Conference (JUDCon Brasil 2014), que acontece no dia 26 de setembro, em São Paulo</span></span></strong><span style="font-family:Arial, serif;"><span lang="pt-BR"><b>.</b></span></span></p>

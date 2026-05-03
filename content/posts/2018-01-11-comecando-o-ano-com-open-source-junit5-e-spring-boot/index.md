@@ -9,6 +9,7 @@ description: 'Nesse primeiro encontro técnico do ano, o SouJava realizará, em 
   19:30 – Abertura 19:40 – JUnit 5: Maior e melhor – Tiago de Freitas Lima 20:20 –
   Spring Boot: Mais produtividade com Java – Mateus Malaquias 21:00 – Mud'
 tags: junit, open source, Spring, adopt a jsr, encontro técnico, Eventos
+layout: post
 ---
 
  <br>

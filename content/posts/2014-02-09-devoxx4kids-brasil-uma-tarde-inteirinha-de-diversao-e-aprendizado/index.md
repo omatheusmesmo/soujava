@@ -9,6 +9,7 @@ description: 'Destinado ao público jovem, entre 7 e 17 anos, o Devoxx4Kids faz 
   uma maneira mais descontraída e cheia de diversão. Se o seu filho gosta de computadores,
   jogos, brinquedos eletrônicos e é bem focado, não deixe-o de fora! Quando: 16 d'
 tags: Eventos, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/02/topo-post-630px-devoxx4kidsbr-2014-1.png"><img decoding="async" class="alignnone size-full wp-image-1350" alt="topo-post-630px-devoxx4kidsbr-2014" src="/wp-content/uploads/2014/02/topo-post-630px-devoxx4kidsbr-2014-1.png" width="630" height="200"></a><br>

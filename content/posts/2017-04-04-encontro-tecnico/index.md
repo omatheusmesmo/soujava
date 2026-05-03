@@ -9,6 +9,7 @@ description: 'O encontro técnico do SouJava de abril dará grandes dicas para o
   Inscrições : https://goo.gl/forms/sCXFC5UHwwIfRtIf1 Entrada : Gratuíta Título :
   5 Erros que devs Java profissionais cometem que os imp'
 tags: carreira, jaa, java, soujava, adopt a jsr, encontro técnico, Eventos, Java
+layout: post
 ---
 
 O encontro técnico do SouJava de abril dará grandes dicas para o desenvolvedor Java turbinar sua carreira .o evento contará com a presença do JavaMan (Bruno Souza).

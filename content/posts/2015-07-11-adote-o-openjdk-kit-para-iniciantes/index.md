@@ -9,6 +9,7 @@ description: 'Conheca o livro online sobre o OpenJDK: Adote o OpenJDK – Kit pa
   funciona o OpenJDK, como fazer o build do OpenJDK e como contribuir na versão oficial
   do livro em ingles Adopt OpenJDK: Getting Started Kit http://neomatrix369.g'
 tags: SouJava
+layout: post
 ---
 
 Conheca o livro online sobre o OpenJDK: Adote o OpenJDK – Kit para iniciantes<br>

@@ -9,6 +9,7 @@ description: 'Estamos começando a preparar o JustJava 2012 , o principal evento
   o dia 29 de fevereiro 7 de março (prazo prorrogado) , pois está aberta a chamada
   de trabalhos para o JustJava 2012! As submissões podem ser para realização de '
 tags: Eventos, JustJava
+layout: post
 ---
 
 Estamos começando a preparar o <a title="Página do Just Java no SouJava.org.br" href="/eventos/justjava-2012/">JustJava 2012</a>, o principal evento independente sobre a tecnologia Java no Brasil, que será realizado nos dias 18 e 19 de maio! E você, Profissional Java Brasileiro, pode participar enviando a sua palestra até o <strong>dia <del>29 de fevereiro</del></strong><strong> 7 de março (prazo prorrogado)</strong>, pois está aberta a chamada de trabalhos para o JustJava 2012!<br>

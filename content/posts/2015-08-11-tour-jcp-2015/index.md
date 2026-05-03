@@ -9,6 +9,7 @@ description: O Java Community Process (JCP) é um mecanismo cujo objetivo é ela
   cidades brasileiras. 25 de agosto, Campinas 26 de agosto, São Paulo 27 de agosto,
   Rio de Janeiro 29 de agosto, São Carlos 31 de agosto, Porto Alegre 1 de setem
 tags: SouJava
+layout: post
 ---
 
 <span style="font-weight:400;">O </span><a href="https://www.jcp.org/"><span style="font-weight:400;">Java Community Process (JCP)</span></a><span style="font-weight:400;"> é um mecanismo cujo objetivo é elaborar especificações técnicas padrão para a tecnologia Java e entre os dias 25 de agosto até 1 de setembro acontecerá um Tour com alguns membros do comitê executivo em algumas cidades brasileiras.</span><br>

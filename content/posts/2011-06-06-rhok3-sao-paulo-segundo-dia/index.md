@@ -10,6 +10,7 @@ description: RHoK#3 Sao Paulo, 4 de Junho de 2011. O Google, Yahoo, Banco Mundia
   em poder apresentar e demonstrar as suas apps,. Os 5 juízes estão procurando por
   criati
 tags: RHoK
+layout: post
 ---
 
 <div>RHoK#3<br>

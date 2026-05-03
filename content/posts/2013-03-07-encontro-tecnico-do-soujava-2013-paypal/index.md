@@ -10,6 +10,7 @@ description: Interessado em como utilizar frameworks open source na sua empresa?
   utiliza e se beneficia de frameworks open source dentro de seus produtos e no
 tags: java, open source, paypal, reunião, soujava, técnica, Eventos, Java, Reuniões,
   SouJava
+layout: post
 ---
 
 <h2>Interessado em como utilizar frameworks open source na sua empresa?</h2>

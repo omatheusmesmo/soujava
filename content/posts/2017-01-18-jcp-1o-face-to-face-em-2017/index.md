@@ -10,6 +10,7 @@ description: 'Nos últimos dias 10 e 11 de janeiro, em Londres, ocorreu o primei
   MicroProfile Update (ainda sem JSR) Java ME (JSR’s 360 e 361) NoSQL (ainda sem JSR'
 tags: adopt a jsr, JCP, SouJava
 image: /wp-content/uploads/2016/01/jcp_large.png
+layout: post
 ---
 
 Nos últimos dias 10 e 11 de janeiro, em Londres, ocorreu o primeiro encontro “face to face” do JCP em 2017.<br>

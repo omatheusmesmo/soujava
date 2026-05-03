@@ -9,6 +9,7 @@ description: 'No último dia 12, o SouJava participou de mais uma votação no J
   com o intuito de aumentar a transparência do processo, garantir ampla participação
   nas atividades referentes, aumentar a agilidade e melhorar a governanç'
 tags: jcp, jsr, JCP
+layout: post
 ---
 
 No último dia 12, o SouJava participou de mais uma votação no JCP apoiando a <a title="JSR #348: Towards a new version of the Java Community Process" href="http://jcp.org/en/jsr/summary?id=348" target="_blank" rel="noopener">JSR #348: Towards a new version of the Java Community Process</a>. Esta JSR tem como objetivo definir uma nova versão do Java Community Process, alterando a versão anterior com o intuito de aumentar a <strong>transparência </strong>do processo, garantir ampla <strong>participação </strong>nas atividades referentes, aumentar a <strong>agilidade </strong>e melhorar a <strong>governança</strong> do processo.<br>

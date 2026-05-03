@@ -10,6 +10,7 @@ description: 'ATENÇÃO: Devido a greve dos ônibus e da grande confusão que se
   de laboratório. Data: será divulgada em breve Horário: 19:00 Local: Oracle Brasil,
   R'
 tags: comunidade, java, encontro técnico
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/05/encontro-tecnico-maio2014-topo-post-630x2501-1.jpg"><img decoding="async" class="alignnone size-full wp-image-1476" src="/wp-content/uploads/2014/05/encontro-tecnico-maio2014-topo-post-630x2501-1.jpg" alt="encontro-tecnico-maio2014-topo-post-630x250" width="630" height="250" srcset="/wp-content/uploads/2014/05/encontro-tecnico-maio2014-topo-post-630x2501-1.jpg 630w, /wp-content/uploads/2014/05/encontro-tecnico-maio2014-topo-post-630x2501-1-300x119.jpg 300w" sizes="(max-width: 630px) 100vw, 630px"></a>

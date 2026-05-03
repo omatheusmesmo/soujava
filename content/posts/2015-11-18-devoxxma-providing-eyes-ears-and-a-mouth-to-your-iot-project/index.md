@@ -9,6 +9,7 @@ description: 'O SouJava esta em Marrocos, e gravamos a apresentação de IOT: Pr
   This session discusses how you can use Intel RealSense in different IoT projects
   and contexts to provide amazing user experiences with gestures'
 tags: cloud, comunidade, devoxx, devoxxma, internet das coisas, iot, java, DevoxxMA
+layout: post
 ---
 
 O SouJava esta em Marrocos, e gravamos a apresentação de IOT: Providing Eyes, Ears, and a Mouth to Your IoT Project, Apresentado por Yara Senger e Vinicius Senger.<br>

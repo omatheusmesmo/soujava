@@ -9,6 +9,7 @@ description: 'No último dia 18 o SouJava apoiou as JSRs que definem a nova vers
   Typed Languages on the JavaTM Platform e JSR 334: Small Enhancements to the JavaTM
   Programming Language , e votou favorável em todas elas. Mas o grupo tem preocupaçõe'
 tags: jcp, jsr, JCP
+layout: post
 ---
 
 No último dia 18 o SouJava apoiou as JSRs que definem a nova versão da plataforma Java, o Java 7 (<a title="JSR 336: JavaTM SE 7 Release Contents" href="http://jcp.org/en/jsr/summary?id=336" target="_blank" rel="noopener">JSR 336: JavaTM SE 7 Release Contents</a>, <a href="http://jcp.org/en/jsr/summary?id=203" target="_blank" rel="noopener">JSR 203: More New I/O APIs for the JavaTM Platform (“NIO.2”)</a>, <a title="JSR 292: Supporting Dynamically Typed Languages on the JavaTM Platform" href="http://jcp.org/en/jsr/summary?id=292" target="_blank" rel="noopener">JSR 292: Supporting Dynamically Typed Languages on the JavaTM Platform</a> e <a title="JSR 334: Small Enhancements to the JavaTM Programming Language" href="http://jcp.org/en/jsr/summary?id=334" target="_blank" rel="noopener">JSR 334: Small Enhancements to the JavaTM Programming Language</a>, e votou favorável em todas elas. Mas o grupo tem preocupações com o futuro do JCP, e é por isso que participamos do processo e do seu comitê executivo, e estamos trabalhando nas JSRs que propõem mudanças no JCP, para torná-lo mais aberto e participativo.<br>

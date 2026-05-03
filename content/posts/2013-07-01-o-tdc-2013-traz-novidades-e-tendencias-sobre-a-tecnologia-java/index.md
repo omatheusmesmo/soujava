@@ -9,6 +9,7 @@ description: Você que curte Java não pode perder a oportunidade de conhecer ma
   do Itaim Bibi. Serão quatro trilhas incríveis para você ficar por dentro do recém
   lançado Java EE 7, Java FX, JDK 8 e muito mais! Saiba mais sobre estas novid
 tags: Eventos, Java
+layout: post
 ---
 
 <img decoding="async" alt="" src="http://www.thedevelopersconference.com.br/img/barras/2013/barra-top-basic-875X80.jpg">

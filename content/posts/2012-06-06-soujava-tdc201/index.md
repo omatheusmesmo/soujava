@@ -10,6 +10,7 @@ description: 'Entre os dias 4 a 8 de Julho de 2012, acontece o TDC (The Develope
   organização do evento coordenando 4 trilhas associadas ao Java: Java University
   *: dia 04'
 tags: tdc, Eventos, SouJava
+layout: post
 ---
 
 Entre os dias 4 a 8 de Julho de 2012, acontece o <a title="Página do TDC" href="http://www.thedevelopersconference.com.br/" target="_blank" rel="noopener">TDC (The Developers Conference)</a>, evento que se destaca pela diversidade de assuntos, com mais de 30 trilhas, organizadas por diferentes comunidades e grupos de usuários atuantes em tecnologia e desenvolvimento de software.<br>

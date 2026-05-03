@@ -9,6 +9,7 @@ description: O SouJava juntamente com o INSTITUTO CAMPUS PARTY, vao ajudar a com
   para dormir no evento (Camping em Dupla) para as 15 primeiras duplas que se inscreverem
   no formulario abaixo. *Nao serao aceitas incricoes individuais, apenas d
 tags: SouJava
+layout: post
 ---
 
 O SouJava juntamente com o INSTITUTO CAMPUS PARTY, vao ajudar a comunidade Java a participar da Campus Party 2013.<br>

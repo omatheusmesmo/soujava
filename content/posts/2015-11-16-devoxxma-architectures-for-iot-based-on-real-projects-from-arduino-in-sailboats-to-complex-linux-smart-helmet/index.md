@@ -10,6 +10,7 @@ description: 'Direto do Devoxx Marrocos, em exclusivo o SouJava teve acesso a ap
   https://youtu.be/KzOZDCP5S4E Descrição: During this talk we will show 5 different
   IoT real projects using different architecture basis: Project 1: We start'
 tags: DevoxxMA
+layout: post
 ---
 
 Direto do Devoxx Marrocos, em exclusivo o SouJava teve acesso a apresentação na integra da palestra: Architectures for IoT based on real projects: from Arduino in sailboats to complex Linux smart helmet.<br>

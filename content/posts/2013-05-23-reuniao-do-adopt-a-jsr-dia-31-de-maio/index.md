@@ -9,6 +9,7 @@ description: '—– Mensagem Traduzida do original em ingles abaixo —— Reun
   no horario de Brasilia. Destacamoos os organizadores: Bruno (Javaman), e o Martijn
   Verburg. Os dois vao discutir e trocar ideias principalmente dentre de outros assu'
 tags: SouJava
+layout: post
 ---
 
 —– Mensagem Traduzida do original em ingles abaixo ——<br>

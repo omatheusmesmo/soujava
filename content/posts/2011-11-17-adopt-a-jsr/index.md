@@ -9,6 +9,7 @@ description: A Adopt a JSR é uma iniciativa internacional criada pelo SouJava e
   para que os membros do SouJava passem a participar, ou participem mais ativamente
   das JSRs, como observadores. Desse modo, o grupo de usuários ganha uma v
 tags: SouJava
+layout: post
 ---
 
 A <a title="Adopt a JSR" href="/servicos/adopt-a-jsr/">Adopt a JSR</a> é uma iniciativa internacional criada pelo SouJava e pela London Java Community, com o objetivo de aumentar a participação dos grupos de usuários nas JSRs, as especificações do JCP.<br>

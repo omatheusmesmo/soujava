@@ -9,6 +9,7 @@ description: Ola Pessoal, Durante o TDC, o SouJava está organizando a Trilha Ja
   do Brasil! A mais esperada versão da máquina virtual Java vai ser oficialmente anunciada,
   em uma transmissão internacional que faremos daqui, e você pode participar
 tags: Eventos
+layout: post
 ---
 
 Ola Pessoal,<br>

@@ -9,6 +9,7 @@ description: 'A Red Hat, fornecedora líder mundial de soluções de código abe
   Conference é um evento de porte internacional feito “Por Desenvolvedores, Para Desenvolvedores”
   e que reunirá a comunidade entusiasta da tecnologia JBoss open '
 tags: Eventos
+layout: post
 ---
 
 <p class="western" align="center"><span style="font-family:Arial, serif;"><span lang="pt-PT">A Red Hat, fornecedora líder mundial de soluções de código aberto, anuncia a publicação da Agenda do JBoss Users&amp;Developers Conference (JUDCon Brasil 2014), que acontece no dia 26 de setembro, em São Paulo</span></span><span style="font-family:Arial, serif;"><span lang="pt-BR">.</span></span></p>

@@ -10,6 +10,7 @@ description: Estão abertas as chamadas de trabalhos para o evento de MicroServi
   e diversos artigos relacionados ao assunto vem surgindo. Eventualmente pode-se desenvolver
   microsserviços com Java EE, porém os profiles atuais não são a melhor altern
 tags: java, java EE, JEE, MicroProfile, microservico, NoSQL, soujava, Eventos
+layout: post
 ---
 
  <br>

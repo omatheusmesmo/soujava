@@ -9,6 +9,7 @@ description: 'O SouJava estará fazendo uma campanha e o vencedor ganhará uma e
   Amaro, Avenida Engenheiro Eusébio Stevaux 823. Para participar basta fazer: Fazer
   um post sobre qualquer palestra do JUDCon 2013: Brazil no Facebook. A Agenda d'
 tags: SouJava
+layout: post
 ---
 
 O SouJava estará fazendo uma campanha e o vencedor ganhará uma entrada para o evento internacional de tecnologias JBoss, o JUDCon 2013: Brazil (JBoss Users &amp; Developers Conference), que acontecerá nos dias 19 e 20 no SENAC Campus Santo Amaro, Avenida Engenheiro Eusébio Stevaux 823. Para participar basta fazer:

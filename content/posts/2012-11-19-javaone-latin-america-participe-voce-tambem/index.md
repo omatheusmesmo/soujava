@@ -9,6 +9,7 @@ description: 'E o grande dia está chegando! O JavaOne Latin America 2012 , um d
   massiva dos JUGs no evento, a Oracle com o apoio do SouJava, criaram o programa:
   o seu JUG no JavaOne Latin America. Para usufruir das facilidades que a Oracle dis'
 tags: JavaOne
+layout: post
 ---
 
 E o grande dia está chegando! O <a href="http://www.oracle.com/javaone/lad-pt/home/index.html">JavaOne Latin America 2012</a>, um dos maiores eventos sobre a tecnologia Java do mundo acontecerá entre os dias 4 e 6 de dezembro, em São Paulo, capital, no <a href="https://goo.gl/maps/Zwf4x">Transamérica Expo Center</a>.<br>

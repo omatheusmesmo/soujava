@@ -9,6 +9,7 @@ description: 'O próximo encontro técnico do SouJava, mês de novembro, será o
   coordenado pela comunidade OpenEJB, resultando em um servidor de aplicações certificado.
   Data: 25 de novembro, quarta-feira. Horário: 19:30 Local: http://app.webinarjam.ne'
 tags: SouJava
+layout: post
 ---
 
  <br>

@@ -9,6 +9,7 @@ description: 'No dia 25 de março, quarta-feira, o SouJava promoverá um encontr
   Luca Garulli autor do OrientDB . Data: 25 de março, quarta-feira Horário: 19:00
   Local: Auditório da Globalcode Av. Bernardino de Campos, 327 cj. 2'
 tags: encontro técnico, eventos, SouJava
+layout: post
 ---
 
 No dia 25 de março, quarta-feira, o <a title="Sobre" href="/sobre/">SouJava </a>promoverá um encontro técnico, o primeiro encontro do ano, visando fortalecer a cultura de desenvolvimento na plataforma Java. Nesse encontro contaremos com <a title="Twitter do Otávio Santana" href="https://twitter.com/otaviojava" target="_blank" rel="noopener">Otávio Santana</a>, além de um convidado internacional, <a title="Twitter de Luca Garulli" href="https://twitter.com/lgarulli" target="_blank" rel="noopener">Luca Garulli</a> autor do <a title="Twitter do OrientDB" href="https://twitter.com/OrientDB" target="_blank" rel="noopener">OrientDB</a>.

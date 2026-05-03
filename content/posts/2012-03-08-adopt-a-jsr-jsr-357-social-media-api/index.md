@@ -11,6 +11,7 @@ description: 'O Programa criado pelo SouJava e London Java Community, O Adopt a 
 tags: adopt a jsr, google, iniciativa soujava, java community, java community process,
   java jsr, jcp, jsr 357, JSR 357 – Social Media API, jug brasileiro, maior jug brasileiro,
   soujava, thomas modeneis, werner keil, JCP, SouJava
+layout: post
 ---
 
 O Programa criado pelo SouJava e London Java Community, O <a title="Adopt a JSR" href="/servicos/adopt-a-jsr/">Adopt a JSR</a> está a todo vapor, a idéia inicialmente proposta pelo JUG Brasileiro esta atravessando o mundo e nossos esforcos para atrair a atenção do publico estão dando cada vez mais resultados. Obrigado a todos os colaboradores do SouJava e também todos os leitores do nosso site que tem contribuido com a inciativa.<br>

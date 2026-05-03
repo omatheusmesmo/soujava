@@ -9,6 +9,7 @@ description: Esta segunda-feira, dia 23 de maio será o último dia para submete
   ( @brjavaman ) e Leonardo Galvão ( @lgalvao ), e possivelmente alguns outros membros
   do SouJava, estarão de plantão para ajudar você a submeter uma palestra c
 tags: javaone, Eventos, JavaOne
+layout: post
 ---
 
 Esta segunda-feira, dia 23 de maio será o último dia para submeter palestras para o JavaOne em São Francisco, o maior evento dedicado à tecnologia Java do mundo.<br>

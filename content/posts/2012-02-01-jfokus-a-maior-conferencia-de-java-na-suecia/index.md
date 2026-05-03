@@ -10,6 +10,7 @@ description: Jfokus é a maior conferencia anual da Suécia e reune todos os pro
   você vai ter uma oportunidade única de se atualizar com as ultimas novid
 tags: anual, conferencia, experiencia unica, forum, forum 2012 suica, jfokus, soujava
   jfokus, suica, ultimas tendencias, Eventos, SouJava
+layout: post
 ---
 
 Jfokus é a maior conferencia anual da Suécia e reune todos os profissionáis do mundo Java. O evento ocorre juntamente com o Javaforum Stockholm. O Javaforum é uma comunidade oficial de desenvolvedores (JUG) que tem como seu principal objetivo ajudar os desenvolvedores de toda a Suécia.<br>

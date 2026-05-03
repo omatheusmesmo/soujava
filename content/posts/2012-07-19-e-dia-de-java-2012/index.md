@@ -9,6 +9,7 @@ description: Mais uma vez o SouJava participa do Comitê Organizador do É dia d
   de software em Java, apresentando os principais avanços e tendências desta tecnologia.
   O evento é direcionado para profissionais do mercado, aluno
 tags: DiaDeJava, Eventos, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2012/07/logo2012.jpg"><img decoding="async" class="size-medium wp-image-780 alignleft" title="e-dia-de-java2012" src="/wp-content/uploads/2012/07/logo2012.jpg?w=300" alt="É Dia de Java 2012" width="300" height="117" srcset="/wp-content/uploads/2012/07/logo2012.jpg 428w, /wp-content/uploads/2012/07/logo2012-300x118.jpg 300w" sizes="(max-width: 300px) 100vw, 300px"></a>Mais uma vez o SouJava participa do Comitê Organizador do <a title="Site do evnto" href="http://www2.dc.ufscar.br/diadejava/faces/index.xhtml" target="_blank" rel="noopener">É dia de Java</a>, evento gratuito que será realizado nos dias 24 e 25 de Agosto de 2012, na <a title="Universidade Federal de São Carlos" href="http://www.dc.ufscar.br/" target="_blank" rel="noopener">Universidade Federal de São Carlos</a>, cujo objetivo principal é fortalecer a comunidade de desenvolvedores de software em Java, apresentando os principais avanços e tendências desta tecnologia.<br>

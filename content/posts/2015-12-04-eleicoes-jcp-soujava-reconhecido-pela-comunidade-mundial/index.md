@@ -9,6 +9,7 @@ description: As eleições do Executive Committee (EC) deste ano foram concluida
   e que tem o trabalho de representar os interesses de empresas e desenvolvedores
   Java do mundo inteiro no processo de padronização do JCP. O SouJava mai
 tags: JCP
+layout: post
 ---
 
 <strong>As eleições</strong> do Executive Committee (EC) deste ano <strong>foram concluidas</strong>. O processo de votacao do <strong>JCP</strong> teve inicio em Junho de 2015.<br>

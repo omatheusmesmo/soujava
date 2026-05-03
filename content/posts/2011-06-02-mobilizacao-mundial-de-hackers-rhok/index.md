@@ -9,6 +9,7 @@ description: Nesse fim de semana, dias 4 e 5 de junho, vai acontecer em São Pau
   No evento, hackers de desenvolvimento de software ajudam no desenvolvimento de soluções
   software livre que podem ajudar equipes de socorro, familiares e mesmo as vít
 tags: Eventos, Java
+layout: post
 ---
 
 Nesse fim de semana, dias 4 e 5 de junho, vai acontecer em São Paulo o RHoK – <a href="http://www.rhok.org/">Random Hacks of Kindness</a>, um evento que se propõe a juntar desenvolvedores para ajudar a amenizar os impactos causados por desastres de grandes proporções.<br>

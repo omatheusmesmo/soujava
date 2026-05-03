@@ -9,6 +9,7 @@ description: 'Fala, pessoal! Que o Devnexus é um dos melhores e maiores eventos
   o que chamaram de “Global JUG Leaders Summit”. Basicamente eles convidaram JUG leaders
   de todo o mundo para um encontro ao estilo “unconference”. Até onde se pôde verific'
 tags: Eventos, Java, Reuniões, SouJava
+layout: post
 ---
 
 Fala, pessoal!<br>

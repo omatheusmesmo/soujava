@@ -10,6 +10,7 @@ description: 'O próximo encontro do JCP será público, e acontecerá dia 14 de
   a conversão de PDT para BRT O meeting será em Ingles. Veja e os detalhes para se
   c'
 tags: SouJava
+layout: post
 ---
 
 O próximo encontro do JCP será público, e acontecerá dia 14 de Junho.<br>

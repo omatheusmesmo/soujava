@@ -9,6 +9,7 @@ description: 'Bom dia, pessoal! Hoje vai rolar o primeiro encontro técnico do S
   MicroProfile: Accelerating the adoption of Java Microservices Palestrante: John
   Clingan Mini-bio: John trabalha como desenvolvedor a mais de 20 anos. John foi produ'
 tags: encontro técnico, Reuniões
+layout: post
 ---
 
 Bom dia, pessoal!<br>

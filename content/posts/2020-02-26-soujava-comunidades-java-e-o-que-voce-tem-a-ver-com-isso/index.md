@@ -10,6 +10,7 @@ description: 'Você é programador ou desenvolve em Java? Se sim, certamente voc
   e, claro, a cobrança tem sido cada vez maior. Tudo isso, eu aposto, você '
 tags: community, developer, java, java community, jug, soujava, SouJava
 image: /wp-content/uploads/2020/02/design-sem-nome-1.png
+layout: post
 ---
 
 Você é programador ou desenvolve em Java? Se sim, certamente você entende que a nossa área tem sido privilegiada em meio à crise de outras profissões nos últimos anos. É óbvio que todo esse aquecimento do mercado não tem só lados positivos. A área exige muito de nós, como uma atualização constante, rotina de estudos, empenho e, claro, a cobrança tem sido cada vez maior. Tudo isso, eu aposto, você já sabe.

@@ -10,6 +10,7 @@ description: O próximo encontro do SouJava, será online, e será sobre MicroPr
   Neste contexto foi lançada uma nova iniciativa no mundo Java o MicroProfile , qu
 tags: comunidade, java, javaEE, MicroProfile, microservices, encontro técnico, Eventos,
   JCP, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2016/10/microprofile-black1.jpg"><img decoding="async" class="wp-image-2808 alignnone" src="/wp-content/uploads/2016/10/microprofile-black1.jpg?w=300" alt="microprofile-black" width="512" height="140" srcset="/wp-content/uploads/2016/10/microprofile-black1.jpg 1000w, /wp-content/uploads/2016/10/microprofile-black1-300x82.jpg 300w, /wp-content/uploads/2016/10/microprofile-black1-768x210.jpg 768w" sizes="(max-width: 512px) 100vw, 512px"></a><br>

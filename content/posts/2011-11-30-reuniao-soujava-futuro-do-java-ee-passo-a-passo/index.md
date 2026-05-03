@@ -9,6 +9,7 @@ description: 'Na próxima sexta-feira, dia 02/dezembro, o SouJava realizará uma
   (Standards-based PaaS) The Java EE platform has evolved extensively over the past
   few years. The Java EE 6 platform allows you to write Web and enterprise '
 tags: Java, Reuniões
+layout: post
 ---
 
 Na próxima sexta-feira, dia 02/dezembro, o SouJava realizará uma reunião com a participação de Arun Gupta falando sobre o Futuro do Java Enterprise Passo-a-Passo.<br>

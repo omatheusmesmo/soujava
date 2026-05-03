@@ -9,6 +9,7 @@ description: 'Esta confirmada a próxima reunião do SouJava na Red Hat, será n
   Av. Brigadeiro Faria Lima, 3900 8o andar – Itaim inscrições: http://goo.gl/xJPLc
   Programação: Título: Migraçāo para Java EE 6 Descrição: Embora a especifcaçāo Java'
 tags: comunidade, java, javaEE, javaEE6, reunião técnica, Eventos, Java, SouJava
+layout: post
 ---
 
 <span style="font-family:Arial, sans-serif;font-size:small;"><br>

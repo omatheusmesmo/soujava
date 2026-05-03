@@ -9,6 +9,7 @@ description: O lançamento mundial do Java 8 acontecerá no próximo dia 25 às 
   mais de 35 sessões técnicas e fórum para perguntas. Se você quiser enviar perguntas
   para a equipe de arquitetos da Oracle com antecedência, basta usar a ha
 tags: SouJava
+layout: post
 ---
 
 <a title="Faça sua inscrição" href="http://eventreg.oracle.com/profile/web/index.cfm?PKWebId=0x637279c68"><img decoding="async" class=" wp-image-1376  alignleft" style="margin:20px;" alt="Lançamento do Java 8" src="/wp-content/uploads/2014/03/java8_banenr_403-1.jpg" width="322" height="322"></a><br>

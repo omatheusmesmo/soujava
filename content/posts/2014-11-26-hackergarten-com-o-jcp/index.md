@@ -9,6 +9,7 @@ description: Venha participar do futuro do Java! Nesse sábado, 29 de novembro, 
   usarem, seja software, documentação, material de educação, etc. A meta é que, no
   final da reunião, um patch ou similar seja submetido para um projeto open source
 tags: Eventos, Java, JCP, SouJava
+layout: post
 ---
 
 <div>

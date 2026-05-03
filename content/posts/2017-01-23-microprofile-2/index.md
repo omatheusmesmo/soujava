@@ -9,6 +9,7 @@ description: 'Para começar o ano, o Soujava seguirá falando da iniciativa Micr
   em quatro dias diferentes, um dia para cada provedor do MicroProfile, e será a partir
   das 19:30 e você pode assistir diretamente de sua casa. 31 de Janeiro – RedHat '
 tags: javaEE, MicroProfile, adopt a jsr, Eventos, SouJava
+layout: post
 ---
 
 <a href="http://microprofile.io/"><img decoding="async" class="alignnone size-medium wp-image-2875" src="/wp-content/uploads/2017/01/microprofile-black.jpg?w=300" alt="microprofile-black" width="300" height="82" srcset="/wp-content/uploads/2017/01/microprofile-black.jpg 1000w, /wp-content/uploads/2017/01/microprofile-black-300x82.jpg 300w, /wp-content/uploads/2017/01/microprofile-black-768x210.jpg 768w" sizes="(max-width: 300px) 100vw, 300px"></a><br>

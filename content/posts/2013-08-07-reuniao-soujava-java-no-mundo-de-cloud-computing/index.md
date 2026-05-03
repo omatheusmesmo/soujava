@@ -9,6 +9,7 @@ description: Ola Pessoal! Com sua característica inigualável de independência
   de ponta, escalabilidade e disponibilidade sem precedentes. Tudo isso traz conveniência,
   agilidade e baixo custo para os projetos. O desenvolvedor Jav
 tags: Eventos, Reuniões, SouJava
+layout: post
 ---
 
 Ola Pessoal!<br>

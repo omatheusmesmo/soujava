@@ -10,6 +10,7 @@ description: 'Esses últimos dias foram movimentados dentro do JCP, abrindo exce
   API Site do Projeto: https://java.net/projects/javaee-security-spec Link no JCP'
 tags: adopt a jsr, JCP, SouJava
 image: /wp-content/uploads/2016/01/jcp_large.png
+layout: post
 ---
 
 Esses últimos dias foram movimentados dentro do JCP, abrindo excelentes oportunidades para a iniciativa Adopt a JSR.<br>

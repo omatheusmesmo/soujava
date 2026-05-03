@@ -11,6 +11,7 @@ description: 'Caros membros do SouJava, O Java Community Process ( JCP ) Executi
   Kingsum Chow O Perfil do candidato segue no link abaixo, em ingles. https:// jcp
   .org/a'
 tags: SouJava
+layout: post
 ---
 
 <div>Caros membros do SouJava,</div>

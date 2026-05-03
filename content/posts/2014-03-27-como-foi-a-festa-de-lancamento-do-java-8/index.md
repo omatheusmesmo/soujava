@@ -9,6 +9,7 @@ description: 'Na última terça-feira, dia 25 de março, foi realizada uma festa
   poro Otávio Santana e pelo Bruno Souza foi “O projeto OpenJDK” e os slides estão
   disponíveis e poder acessados aqui . Na sequência Eder Magalhães apresentou '
 tags: SouJava
+layout: post
 ---
 
 Na última terça-feira, dia 25 de março, foi realizada uma festa celebrando o lançamento do Java 8 na <a title="Página da Globalcode" href="http://www.globalcode.com.br/" target="_blank" rel="noopener">Globalcode São Paulo</a>.<br>

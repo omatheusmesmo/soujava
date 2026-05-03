@@ -9,6 +9,7 @@ description: 'O SouJava e a TOTVS trabalharam juntas para receber no dia 16/05 u
   da reunião: Bruno Souza , Fabio Velloso e Yara M H Senger , além de representante
   da TOTVS. Conheça o Comitê Executivo do Java Community Process, grupo que gu'
 tags: JCP, SouJava
+layout: post
 ---
 
 O <a title="Sobre o SouJava" href="/sobre/">SouJava</a> e a <a title="Sobre a TOTVS" href="https://www.totvs.com/sobre-a-totvs/nossa-historia" target="_blank" rel="noopener">TOTVS</a> trabalharam juntas para receber no dia 16/05 uma reunião presencial (Face2Face) do <a title="Executive Committee Info" href="http://jcp.org/en/participation/committee" target="_blank" rel="noopener">Comitê Executivo do JCP</a> no Brasil, que contará com a participação de três representantes do SouJava no <a title="Site do JCP" href="http://jcp.org/" target="_blank" rel="noopener">Java Community Process</a> participando da reunião: <a title="Twitter do Bruno Souza" href="https://twitter.com/brjavaman" target="_blank" rel="noopener">Bruno Souza</a>, <a title="Twitter do Fabio Velloso" href="https://twitter.com/fabiovelloso" target="_blank" rel="noopener">Fabio Velloso</a> e <a title="Twitter da Yara M H Senger" href="https://twitter.com/yarasenger" target="_blank" rel="noopener">Yara M H Senger</a>, além de representante da TOTVS.<br>

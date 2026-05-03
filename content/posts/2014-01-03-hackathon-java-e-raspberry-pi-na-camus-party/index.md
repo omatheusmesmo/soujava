@@ -10,6 +10,7 @@ description: Já pensou em desenvolver projetos para Internet das Coisas utiliza
   Senger e outros colaboradores do SouJava. Logo após o inicio do Hackathon vamos
   realizar u
 tags: cam, Campus Party, soujava, Vinicius Senger, Eventos, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/02/topo-post-630px-campusparty2014.png"><img decoding="async" class="alignnone size-full wp-image-1339" alt="topo-post-630px-campusparty2014" src="/wp-content/uploads/2014/02/topo-post-630px-campusparty2014.png" width="630" height="295" srcset="/wp-content/uploads/2014/02/topo-post-630px-campusparty2014.png 630w, /wp-content/uploads/2014/02/topo-post-630px-campusparty2014-300x140.png 300w" sizes="(max-width: 630px) 100vw, 630px"></a><br>

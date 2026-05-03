@@ -10,6 +10,7 @@ description: Nessa próxima segunda-feira, dia 25/julho, faremos uma reunião t�
   e também estará transmitindo via webcast. A inscrição é gratuita , e as vagas são
   li
 tags: Java, Reuniões
+layout: post
 ---
 
 Nessa próxima segunda-feira, dia 25/julho, faremos uma reunião técnica do SouJava. Vamos aproveitar a presença do Evangelista da Amazon, Jinesh Varia, que vem apresentar a palestra “Arquitetando para a Nuvem, melhores práticas”.<br>

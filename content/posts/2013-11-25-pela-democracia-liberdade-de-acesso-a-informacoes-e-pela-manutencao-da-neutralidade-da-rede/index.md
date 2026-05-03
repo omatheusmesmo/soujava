@@ -10,6 +10,7 @@ description: 'Nos próximos dias, a Câmara dos Deputados votará um projeto de 
   um ponto que é crucial, a Neutralidade da Rede. A Neutralidade da Rede é uma premissa/característica
   que remonta às origens da Internet, na qual todos os pacotes de da'
 tags: SouJava
+layout: post
 ---
 
 <span style="line-height:1.5;"><a href="/wp-content/uploads/2014/02/topo-post-630px-marcocivil-nov2013.png"><img decoding="async" class="alignnone size-full wp-image-1342" alt="topo-post-630px-marcocivil-nov2013" src="/wp-content/uploads/2014/02/topo-post-630px-marcocivil-nov2013.png" width="630" height="295" srcset="/wp-content/uploads/2014/02/topo-post-630px-marcocivil-nov2013.png 630w, /wp-content/uploads/2014/02/topo-post-630px-marcocivil-nov2013-300x140.png 300w" sizes="(max-width: 630px) 100vw, 630px"></a></span><br>

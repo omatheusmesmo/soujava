@@ -9,6 +9,7 @@ description: Em São Paulo, nos dias 7 e 8 de março, a Globalcode realizará o 
   destinado ao público jovem, a partir dos 7 anos, que busca ensinar programação e
   um pouco de eletrônica para as novas gerações. O evento é compo
 tags: SouJava
+layout: post
 ---
 
 <img decoding="async" class="alignnone" src="https://s3-sa-east-1.amazonaws.com/globalcodesp/devoxx4kids/2014/img/logos/logo_D4K-BRASIL_1066x375.png" alt="" width="631" height="230"><br>

@@ -9,6 +9,7 @@ description: O SouJava está de luto pela perda de um grande amigo e incentivado
   DFJUG, um dos mais importantes Grupos de Usuários Java (JUG) do mundo! Com atuações
   em outros JUGs em todo mundo, Daniel ajudou a fundar o movimento “BrasilJUGs”,
 tags: comunidade, daniel, df-jug, open source, Java, SouJava
+layout: post
 ---
 
 <p style="text-align:justify;"><img decoding="async" class="alignnone wp-image-2819" src="/wp-content/uploads/2016/11/daniel_01.png?w=300" alt="daniel_01" width="321" height="321" srcset="/wp-content/uploads/2016/11/daniel_01.png 400w, /wp-content/uploads/2016/11/daniel_01-300x300.png 300w, /wp-content/uploads/2016/11/daniel_01-150x150.png 150w" sizes="(max-width: 321px) 100vw, 321px"></p>

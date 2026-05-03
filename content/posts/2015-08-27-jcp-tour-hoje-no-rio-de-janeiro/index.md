@@ -9,6 +9,7 @@ description: 'Hoje, Quinta-feira, 27 de Agosto de 2015 às 19:00 (BRT) no Instit
   fora dessa! 🙂 1) Quem quer ser um milionário? – Apresentação 1 (em português) Speaker:
   Otávio Santana 2) Distributed Computing with Hazelcast – Apresentação 2 (e'
 tags: SouJava
+layout: post
 ---
 
 Hoje, Quinta-feira, 27 de Agosto de 2015 às 19:00 (BRT) no Instituto Infnet, o SouJava se junta ao RioJUG para promover mais um evento de altissima qualidade e gratuito, Hoje é dia de JCP Tour.<br>

@@ -9,6 +9,7 @@ description: 'Não deixe de participar do JavaOne Brasil Neste ano o JavaOne Lat
   Core Java Platform Java EE, Web Profile, Platform Technologies, Web Services, and
   the Cloud Java ME, Mobile, Embedded, and Devices A submissão de palestras e'
 tags: call4papers, javaone, Eventos, JavaOne
+layout: post
 ---
 
 <figure id="attachment_368" aria-describedby="caption-attachment-368" style="width: 211px" class="wp-caption alignright"><a href="http://www.oracle.com/javaone/lad-en/program/index.html"><img decoding="async" class="size-full wp-image-368 " title="JavaOne" src="/wp-content/uploads/2011/10/javaone.jpg" alt="Participe" width="211" height="132"></a><figcaption id="caption-attachment-368" class="wp-caption-text">Não deixe de participar do JavaOne Brasil</figcaption></figure><br>

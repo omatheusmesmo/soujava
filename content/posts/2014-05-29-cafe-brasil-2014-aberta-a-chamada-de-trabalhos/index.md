@@ -9,6 +9,7 @@ description: 'Foi aberta a chamada de trabalhos (Call for Papers) para o Café B
   e abordará os seguintes temas: Java SE, Java FX; Linguagens na JVM; Java Embarcado;
   Java EE; Spring; SOA; NoSQL; Big Data; Cloud; A submissão de palestras poder'
 tags: cafe brasil, cafebrasil, java, Eventos, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/06/20140606-cafebrasil-topo-post-630x300-2.png"><img decoding="async" class="alignnone size-full wp-image-1496" src="/wp-content/uploads/2014/06/20140606-cafebrasil-topo-post-630x300-2.png" alt="20140606-cafebrasil-topo-post-630x300" width="630" height="250"></a><br>

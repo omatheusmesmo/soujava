@@ -9,6 +9,7 @@ description: 'Festa! O Java Community Process, o processo de padronização que 
   18 de junho, quarta-feira Horário : 19h30 Local : Oracle Brasil Endereço : Rua Doutor
   José Áureo Bustamante, 455 – Vila Cordeiro, São Paulo – SP Inscrições : http:/'
 tags: jcp, Eventos, JCP, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/06/20140611-festa-jcp-18anos-topo-post.png"><img decoding="async" class="alignnone size-full wp-image-1505" src="/wp-content/uploads/2014/06/20140611-festa-jcp-18anos-topo-post.png" alt="20140611-festa-jcp-18anos-topo-post" width="630" height="300" srcset="/wp-content/uploads/2014/06/20140611-festa-jcp-18anos-topo-post.png 630w, /wp-content/uploads/2014/06/20140611-festa-jcp-18anos-topo-post-300x143.png 300w" sizes="(max-width: 630px) 100vw, 630px"></a><br>

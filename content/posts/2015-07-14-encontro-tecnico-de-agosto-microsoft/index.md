@@ -10,6 +10,7 @@ description: 'O próximo encontro técnico do mês de agosto será na Microsoft,
   SP, 04578-000 Data: 8 de agosto, sábado. Horário: 14:00 Inscrição: https://goo.gl/ujiwf8
   T'
 tags: encontro técnico, SouJava
+layout: post
 ---
 
 O próximo encontro técnico do mês de agosto será na Microsoft, nesse encontro falaremos sobre empreendedorismo, startup, open source, cloud e Java é claro.<br>

@@ -9,6 +9,7 @@ description: 'Está chegando mais uma edição do TDC Floripa! O Call for Papers
   de algumas trilhas: NoSQL, Microservices e Java EE. Ah… e se quiser ajudar a divulgar
   essas trilhas, é só dar um RT nos tweets abaixo: Java EE #TrilhaJavaEE A'
 tags: Eventos, SouJava
+layout: post
 ---
 
 <img decoding="async" class=" size-full wp-image-2964 aligncenter" src="/wp-content/uploads/2018/02/banner-tdc2018-florianopolis-468x60-2.png" alt="banner-tdc2018-florianopolis-468x60" width="468" height="60"><br>

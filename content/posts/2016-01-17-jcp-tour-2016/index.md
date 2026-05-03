@@ -10,6 +10,7 @@ description: 'O Java Community Process (JCP) é um mecanismo cujo objetivo é el
   de Janeiro 25 de janeiro, Vitória Espírito Santo 26 de janeiro, São Paulo Em São
   P'
 tags: carreira, jcp, encontro técnico, Java, JCP, SouJava
+layout: post
 ---
 
 <img decoding="async" class="wp-image-1679 aligncenter" src="/wp-content/uploads/2016/01/jcp_large.png?w=300" alt="jcp_large" width="300" height="148" srcset="/wp-content/uploads/2016/01/jcp_large.png 414w, /wp-content/uploads/2016/01/jcp_large-300x148.png 300w" sizes="(max-width: 300px) 100vw, 300px"><br>

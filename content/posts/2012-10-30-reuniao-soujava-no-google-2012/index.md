@@ -9,6 +9,7 @@ description: 'Esta confirmada a próxima reunião do SouJava na Google, será no
   Brigadeiro Faria Lima, 3900 5o andar – Itaim inscrições: http://goo.gl/zD70R Também
   será possível assistir o evento via youtube, em breve mais informações. Programaç'
 tags: comunidade, google, googlebrasil, java, reunião, técnica, Java
+layout: post
 ---
 
 <span style="font-family:Arial, sans-serif;font-size:small;"><br>

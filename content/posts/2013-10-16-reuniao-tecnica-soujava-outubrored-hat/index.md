@@ -9,6 +9,7 @@ description: 'O próximo encontro técnico do SouJava será na Red Hat e dentre 
   com o Java SE 8 e o Java EE 7. Data: 31 de outubro, quinta-feira Local: Red Hat
   Brasil, Av. Brigadeiro Faria Lima, 3900 8o andar – Itaim Horário: 19:00 Inscrições:'
 tags: encontro técnico, Eventos, Reuniões
+layout: post
 ---
 
 O próximo encontro técnico do SouJava será na Red Hat e dentre os assuntos, como não poderia deixar de ser, será falar sobre o que aconteceu no JavaOne SF, o maior evento de Java que aconteceu entre os dias, além das novidades que virão com o Java SE 8 e o Java EE 7.<br>

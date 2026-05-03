@@ -9,6 +9,7 @@ description: 'O próximo encontro do SouJava que acontecerá neste mês de març
   539 – Consolação, São Paulo ( mapa ) 1° Andar Obs.: Próximo da estação de metrô
   Consolação (Linha Verde) e Paulista (Linha Amarela). Inscrições: http://goo.gl/for'
 tags: encontro técnico, Eventos, Java
+layout: post
 ---
 
 <img decoding="async" class="size-medium wp-image-1643 aligncenter" src="/wp-content/uploads/2015/11/tomee.png?w=300" alt="tomee" width="300" height="213" srcset="/wp-content/uploads/2015/11/tomee.png 900w, /wp-content/uploads/2015/11/tomee-300x213.png 300w, /wp-content/uploads/2015/11/tomee-768x546.png 768w" sizes="(max-width: 300px) 100vw, 300px"><br>

@@ -9,6 +9,7 @@ description: 'WildFly 8 é o mais novo Servidor de Aplicação Java EE 7. Suas p
   Centralizada: Pode ser iniciado em 2 modos: standalone ou domain. Oferece múltiplas
   opções de gerenciar como o CLI, API’s em REST, Console de Administração, '
 tags: java, java EE, WildFly, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/02/topo-post-630x170-lancamento-wildfly-1.png"><img decoding="async" class="alignnone size-full wp-image-1364" alt="Banner do Lançamento Mundial do WildFly 8" src="/wp-content/uploads/2014/02/topo-post-630x170-lancamento-wildfly-1.png" width="630" height="170"></a><br>

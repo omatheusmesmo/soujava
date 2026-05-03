@@ -9,6 +9,7 @@ description: 'O próximo encontro do SouJava, será online. O evento terá assun
   Palestrante: Mauricio Leal Título: 1 + 1 + 1 + …. = Módulos em Java (Project Jigsaw)
   Descrição: Componentes, objetos, módulos, pedaços'
 tags: docker, java9, teste, encontro técnico, Eventos, Java, SouJava
+layout: post
 ---
 
 <span style="font-weight:400;">O próximo encontro do SouJava, será online. O evento terá assuntos como Java 9 e testes em containers. O evento acontecerá no dia 30 de abril, sábado, a partir das 10:00 AM.</span>

@@ -9,6 +9,7 @@ description: 'O Hadoop é uma plataforma distribuída feita em Java voltada para
   com o SouJava com o intuito de falar e tirar dúvida sobre essa ferramenta muito
   utilizada na era do BigData. Local: Globalcode São Paulo / Online Endereço:'
 tags: hadoop. bigdata, java, encontro técnico, Eventos
+layout: post
 ---
 
 <img decoding="async" class="alignnone size-full wp-image-1434" src="/wp-content/uploads/2014/04/encontro-tecnico-abril2014-topo-post-630x170-1.png" alt="encontro-tecnico-abril2014-topo-post-630x170" width="630" height="170" srcset="/wp-content/uploads/2014/04/encontro-tecnico-abril2014-topo-post-630x170-1.png 630w, /wp-content/uploads/2014/04/encontro-tecnico-abril2014-topo-post-630x170-1-300x81.png 300w" sizes="(max-width: 630px) 100vw, 630px"><br>

@@ -10,6 +10,7 @@ description: 'No próximo dia 21 de maio, terça-feira, acontecerá o Encontro T
   de aplicativos móveis e mobilidade com Worklight – Glauco dos Santos Reis 20:45
   a'
 tags: SouJava
+layout: post
 ---
 
 <span style="font-size:13px;">No próximo dia 21 de maio, terça-feira, acontecerá o Encontro Técnico do SouJava na IBM, confira os detalhes.</span>

@@ -10,6 +10,7 @@ description: Como no ano passado, o SouJava participará do The Developer’s Co
   cada trilha é um evento de um dia, o número de palestras a selecionar não é muito
   g
 tags: Eventos
+layout: post
 ---
 
 Como no ano passado, o SouJava participará do <a href="http://www.thedevelopersconference.com.br/tdc/2011/index.html#saopaulo">The Developer’s Conference 2011</a> coordenando a trilha de Java, o evento acontecerá, entre os dias 6 e 10 de julho em São Paulo no campus Vila Olympia, da Universidade Anhembi Morumbi.<br>

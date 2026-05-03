@@ -9,6 +9,7 @@ description: 'A quinta edição do QCon São Paulo ocorrerá nos dias 9, 10 e 11
   WTC Events Center, em São Paulo/SP. O SOUJava estará presente em diversas tracks.
   Venha participar com a gente! Informações e inscrições em: http://qconsp.'
 tags: Eventos, Java, SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/02/topo-post-630px-qconsp-2014.png"><img decoding="async" class="alignnone size-full wp-image-1353" alt="topo-post-630px-qconsp-2014" src="/wp-content/uploads/2014/02/topo-post-630px-qconsp-2014.png" width="630" height="200" srcset="/wp-content/uploads/2014/02/topo-post-630px-qconsp-2014.png 630w, /wp-content/uploads/2014/02/topo-post-630px-qconsp-2014-300x95.png 300w" sizes="(max-width: 630px) 100vw, 630px"></a><br>

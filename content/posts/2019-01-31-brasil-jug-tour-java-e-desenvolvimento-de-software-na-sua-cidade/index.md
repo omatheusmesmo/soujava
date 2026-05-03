@@ -10,6 +10,7 @@ description: 'Nos próximos dias, o melhor palestrante Java do mundo estará na 
   Fara parte desse tour Venkat Subramaniam, considerado o melhor palestrante tecnico '
 tags: SouJava
 image: /wp-content/uploads/2019/01/brasiljugtour2019_mapa.jpeg
+layout: post
 ---
 
 Nos próximos dias, o melhor palestrante Java do mundo estará na SUA cidade!<br>

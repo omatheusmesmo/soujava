@@ -9,6 +9,7 @@ description: 'O JCP Program Awards está na sua 9ª. edição e atualmente é co
   JSR” , que reconhece o líder e grupo de especialistas da JSR mais inovadora, e “Outstanding
   Spec Lead” , que reconhece a liderança de uma JSR. Neste mês, o Sou'
 tags: award, jcp, JCP
+layout: post
 ---
 
 O <a title="JCP Program and Industry Awards" href="http://jcp.org/en/press/news/awards/awards_main" target="_blank" rel="noopener">JCP Program Awards</a> está na sua 9ª. edição e atualmente é composto por três categorias: <em>“JCP Member/Participant of the Year”</em>, que reconhece o membro do JCP que promoveu  o impacto positivo mais significativo na comunidade, <em>“Most Innovative JSR”</em>, que reconhece o líder e grupo de especialistas da JSR mais inovadora, e <em>“Outstanding Spec Lead”</em>, que reconhece a liderança de uma JSR.<br>

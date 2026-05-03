@@ -9,6 +9,7 @@ description: 'O JUDCon (JBoss Users and Developer Conference) é um grande encon
   que os líderes do desenvolvimento destes projetos aprendam e colaborem com os seus
   usuários. O JUDCon 2013: Brasil irá acontecer em 19 e 20 de Abril (sexta e s'
 tags: C4P, call for paper, comunidade, java, java EE, javaEE, jboss, Eventos
+layout: post
 ---
 
 <p lang="pt-BR"><span style="color:#555555;"><span style="font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif;"><span style="font-size:small;">O JUDCon (JBoss Users and Developer Conference) é um grande encontro de desenvolvedores que acontece em várias partes do mundo, dando aos seus usuários a oportunidade de falar e colaborar com os principais líderes da comunidade e permitindo que os líderes do desenvolvimento destes projetos aprendam e colaborem com os seus usuários.</span></span></span></p>

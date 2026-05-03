@@ -10,6 +10,7 @@ description: Este ano o JustJava acontecerá em São Paulo, nos dias 7 e 8 de ju
   termo da vez, e muitas empresas querem testar e fazer uso do conceito. Colocar seus
   proje
 tags: JustJava, soujava, Eventos, SouJava
+layout: post
 ---
 
 Este ano o <a href="/justjava-2013/">JustJava </a>acontecerá em São Paulo, nos dias 7 e 8 de junho e o trabalho para a escolha das palestras está todo vapor.<br>

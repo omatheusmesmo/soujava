@@ -10,6 +10,7 @@ description: 'SouJava vota sim e com 18 votos a favor o JCP-EC aprova a JSR #346
   6 – Nao votaram. O Grupo de Usuarios Java Soujava entende, incentiva e apoia a JSR
   346. Nos Acreditamos que esta iniciativa favorece a criacao de uma implementaca'
 tags: 'adopt a jsr, AdoptAJSR, jcp, JSR #346, soujava, JCP, SouJava'
+layout: post
 ---
 
 SouJava vota sim e com 18 votos a favor o JCP-EC aprova a JSR #346.<br>

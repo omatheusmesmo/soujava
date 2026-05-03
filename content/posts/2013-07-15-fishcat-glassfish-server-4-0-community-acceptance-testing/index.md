@@ -10,6 +10,7 @@ description: 'Ola comunidade Java, segue o texto traduzido do original em inglê
   os desenvolvedores e testers que puderem fazer o download e testar a versao mais
   r'
 tags: SouJava
+layout: post
 ---
 
 Ola comunidade Java, segue o texto traduzido do original em inglês para: GlassFish Server 4.0 Community Acceptance Testing<br>

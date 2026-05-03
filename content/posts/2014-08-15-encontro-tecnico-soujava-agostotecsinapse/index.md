@@ -9,6 +9,7 @@ description: 'O próximo encontro do SouJava acontecerá no dia 21 de agosto, qu
   Av. Bernardino de Campos, 327, São Paulo – SP, 04004-050 Inscrições: http://goo.gl/Af2zUv
   Título: Automatizando a Automatização: Gerando jobs automagicamente no '
 tags: encontro técnico
+layout: post
 ---
 
 <p lang="pt-BR">O próximo encontro do SouJava acontecerá no dia 21 de agosto, quinta-feira, a partir das 19 horas na <a href="http://www.globalcode.com.br/home" target="_blank" rel="noopener">GlobalCode</a> com a participação da <a href="http://www.tecsinapse.com.br/ts2012/" target="_blank" rel="noopener">TecSinapse</a>.</p>

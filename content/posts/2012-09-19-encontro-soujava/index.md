@@ -9,6 +9,7 @@ description: 'Na próxima quinta-feira o SouJava estará promovendo um encontro 
   no final em que todos poderão tirar dúvidas e compartilhar suas experiências. Participe!
   Data: 20 de setembro, quinta-feira Horário: 19:30 Local: Auditório da Globa'
 tags: Eventos, Reuniões, SouJava
+layout: post
 ---
 
 Na próxima quinta-feira o <a title="Sobre" href="/sobre/">SouJava</a> estará promovendo um encontro técnico visando disseminar a cultura de desenvolvimento na plataforma Java. Nesse encontro serão abordados temas como <em>Cloud Computing</em> e <em>Big Data</em>, e ainda uma boa conversa no final em que todos poderão tirar dúvidas e compartilhar suas experiências. <a title="Inscreva-se" href="http://www.globalcode.com.br/gratuitos/minicursos/minicurso-encontro-soujava" target="_blank" rel="noopener">Participe!</a><br>

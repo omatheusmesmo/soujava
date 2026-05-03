@@ -9,6 +9,7 @@ description: 'Aconteceu no último dia 6 de maio, o Java Virtual Developer Day. 
   apresentado no dia. Para isso é necessário que você faça a sua inscrição no website
   a seguir: Java Virtual Developer Day https://oracle.6connex.com/portal/java20'
 tags: SouJava
+layout: post
 ---
 
 <a href="/wp-content/uploads/2014/05/20140512-java-virtual-dev-day-topo-post-630x170-1.jpg"><img decoding="async" class="alignnone size-full wp-image-1471" src="/wp-content/uploads/2014/05/20140512-java-virtual-dev-day-topo-post-630x170-1.jpg" alt="20140512-java-virtual-dev-day-topo-post-630x170" width="630" height="170" srcset="/wp-content/uploads/2014/05/20140512-java-virtual-dev-day-topo-post-630x170-1.jpg 630w, /wp-content/uploads/2014/05/20140512-java-virtual-dev-day-topo-post-630x170-1-300x81.jpg 300w" sizes="(max-width: 630px) 100vw, 630px"></a><br>

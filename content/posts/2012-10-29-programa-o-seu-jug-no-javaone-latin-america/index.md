@@ -11,6 +11,7 @@ description: Nos dias 4 a 6 de dezembro acontecerá um dos maiores eventos Java 
   comunid
 tags: comunidade, javaone, javaonebr, javaonebrasil, Eventos, Java, JavaOne, Reuniões,
   SouJava
+layout: post
 ---
 
 <span style="color:#222222;font-family:arial, sans-serif;">    Nos dias 4 a 6 de dezembro acontecerá um dos maiores eventos Java do mundo, o <a href="http://www.oracle.com/javaone/lad-pt/register/index.html">JavaOne Latin America</a>! É uma grande honra para nossa comunidade que o Brasil faça parte da agenda anual do JavaOne! Vale lembrar que em outros países o evento acontece uma vez a cada dois anos. </span><br>

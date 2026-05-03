@@ -9,6 +9,7 @@ description: 'Acontecerá no dia 17 de janeiro o primeiro encontro técnico do S
   em qualquer lugar do mundo! Local: GlobalCode São Paulo [Avenida Bernardino de Campos,
   327 – São Paulo, 04004-050] Data: 17 de janeiro (quinta-feira) Horário: 19:3'
 tags: comunidade, java, soujava, Eventos
+layout: post
 ---
 
 <p lang="pt-BR">Acontecerá no dia 17 de janeiro o primeiro encontro técnico do SouJava e para começar bem o ano será falado um pouco da expectativa da plataforma para esse novo ano. O evento será disponível também em WebCast, assim você poderá assistir em qualquer lugar do mundo!</p>

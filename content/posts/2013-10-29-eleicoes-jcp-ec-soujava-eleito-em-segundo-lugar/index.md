@@ -9,6 +9,7 @@ description: 'A votacao para o Comite Executivo (EC) do JCP acabou de ser libera
   (95%) SouJava (2 year term) 226 (92%) IBM (2 year term) 226 (91%) Intel (2 year
   term) 214 (90%) Ericsson (2 year term) 196 (88) Fujitsu (2 year term) 194 (8'
 tags: SouJava
+layout: post
 ---
 
 A votacao para o Comite Executivo (EC) do JCP acabou de ser liberada, e o SouJava foi eleito com 92% dos votos em segundo lugar, ficando a frente de importantes players como a IBM e a Intel.<br>

@@ -9,6 +9,7 @@ description: 'É amanha, Terça 07/07 o evento Reactive programming e Concorrên
   – @raphait); 20:30 – Intervalo 15min; 20:45 – Concorrência em Java: do velho oeste
   a atualidade. (Felipe Mamud – @ftmamud ); 21:45 – Encerramento. Local: iMasters '
 tags: SouJava
+layout: post
 ---
 
 É amanha, Terça 07/07 o evento Reactive programming e Concorrência em Java em São Paulo.<br>

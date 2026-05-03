@@ -9,6 +9,7 @@ description: 'Estão abertas as submissões de palestras para o JustJava 2013, o
   não perca essa oportunidade! Submeta sua palestra, ou melhor, suas palestras e participe!
   Data de encerramento da submissão de palestras: 28/fevereiro/2013. No'
 tags: Eventos, Java, JustJava, SouJava
+layout: post
 ---
 
 Estão abertas as submissões de palestras para o JustJava 2013, o evento acontecerá nos dias 7 e 8 de junho na Senac Santo Amaro. O evento é organizado pelo SouJava em parceria com a Sucesu e é um grande evento da comunidade Java Brasileira, não perca essa oportunidade! Submeta sua palestra, ou melhor, suas palestras e participe! Data de encerramento da submissão de palestras: 28/fevereiro/2013. Notificações das palestras aprovadas entre 30 de março.<br>

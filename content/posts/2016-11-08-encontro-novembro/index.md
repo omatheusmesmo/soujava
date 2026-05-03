@@ -9,6 +9,7 @@ description: 'No encontro de novembro, o SouJava terá a participação do Rodri
   Cloud. O evento acontecerá no dia 17 de Novembro, quinta-feira, a partir das 19:30.
   Data: 17 de Novembro Horário: 19:30 Local: https://www.youtube.com/watch?v=ls'
 tags: java, encontro técnico
+layout: post
 ---
 
 No encontro de novembro, o SouJava terá a participação do Rodrigo Cândido ele é especialista Java e JUG Leader do GUJavaSC. Com mais de 16 anos de experiência na área de desenvolvimento de software e falará sobre micro-serviços com Spring Cloud.<br>

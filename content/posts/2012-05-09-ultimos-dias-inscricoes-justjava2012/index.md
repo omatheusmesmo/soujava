@@ -9,6 +9,7 @@ description: 'Estamos nos últimos dias para inscrições para o JustJava , even
   SP O JustJava acontecerá nos dias 18 e 19 de maio (sexta e sábado) e conta com uma
   série de palestrantes nacionais e internacionais. Veja algumas palestras: Java Con'
 tags: JustJava, soujava, Eventos
+layout: post
 ---
 
 Estamos nos <strong>últimos dias para inscrições para o JustJava</strong>, evento que desde o ano 2000 vem sendo o principal evento independente sobre a tecnologia Java no Brasil.<br>

@@ -10,6 +10,7 @@ description: 'No dia 29 de maio, sexta-feira, faremos um encontro técnico para 
   SALVADOR BELO HORIZONTE RR/ESCRITÓRIO BOA VISTA PORTO ALEGRE SÃO PAULO – SOCORRO
   FO'
 tags: encontro técnico, eventos, SouJava
+layout: post
 ---
 
 No dia 29 de maio, sexta-feira, faremos um encontro técnico para os colaboradores do SERPRO. O evento será realizado em São Paulo e transmitido, ao vivo, para diversos escritórios do SERPRO em todo o Brasil, como apresentado abaixo:

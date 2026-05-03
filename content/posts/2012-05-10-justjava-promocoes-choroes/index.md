@@ -9,6 +9,7 @@ description: 'Na semana que vem vai acontecer o JustJava, o Evento Java da Comun
   Você quer ir ao JustJava, assistir as palestras internacionais, trocar ideias e
   informações com alguns dos maiores profissionais Java do Brasil e do mundo, e está '
 tags: Eventos, JustJava
+layout: post
 ---
 
 Na semana que vem vai acontecer o JustJava, o Evento Java da Comunidade Brasileira!<br>
