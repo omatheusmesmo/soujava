@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{#if page.title}{page.title} - {/if}SOUJava</title>
+    <meta name="description" content="{page.description ?: 'Sociedade de Usuários da Tecnologia Java'}">
+    <link rel="stylesheet" href="/static/community.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                </a>
+            </div>
+            <nav class="nav-links">
+                {#for item in cdi:menu.items}
+                <a href="{item.path}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
+                    item.styleClass}class="{item.styleClass}" {/if}>{item.title}</a>
+                {/for}
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container page-content">
+            <article class="post">
+                <header class="post-header" style="margin-bottom: 2rem;">
+                    <h1>{page.title}</h1>
+                    {#if page.date}
+                    <div class="post-meta" style="color: #666; font-size: 0.9rem; margin-top: 0.5rem;">
+                        <time datetime="{page.date}">{page.date}</time>
+                        {#if page.data.author}
+                        <span class="author"> | por {page.data.author}</span>
+                        {/if}
+                    </div>
+                    {/if}
+                </header>
+                
+                {#if page.data.image}
+                <div class="post-image" style="margin-bottom: 2rem;">
+                    <img src="{page.data.image}" alt="{page.title}" style="max-width: 100%; height: auto; border-radius: 8px;" />
+                </div>
+                {/if}
+                
+                <div class="post-content">
+                    {page.content.raw}
+                </div>
+                
+                <div style="margin-top: 3rem;">
+                    <a href="/posts" class="btn btn-secondary">&larr; Voltar para o Blog</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sociedade de Usuários da Tecnologia Java (SOUJava). Todos os direitos reservados. Fomentando
+                o ecossistema e apoiando desenvolvedores.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
