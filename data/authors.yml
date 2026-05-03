@@ -13,7 +13,7 @@ adalberto-zanata:
   nickname: adalberto-zanata
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Adalberto Zanata
 
@@ -22,7 +22,7 @@ bruno-souza:
   nickname: bruno-souza
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Bruno Souza
 
@@ -31,7 +31,7 @@ elder-moraes:
   nickname: elder-moraes
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Elder Moraes
 
@@ -40,7 +40,7 @@ marcelo-de-castro:
   nickname: marcelo-de-castro
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Marcelo de Castro
 
@@ -49,7 +49,7 @@ otavio-santana:
   nickname: otavio-santana
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Otavio Santana
 
@@ -58,7 +58,7 @@ paula-santana:
   nickname: paula-santana
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Paula Santana
 
@@ -67,7 +67,7 @@ rafael-del-nero:
   nickname: rafael-del-nero
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Rafael Del Nero
 
@@ -76,7 +76,7 @@ thomas-modeneis:
   nickname: thomas-modeneis
   job: ""
   profile: ""
-  avatar: ""
+  avatar:
   bio: |
     Thomas Modeneis
 
