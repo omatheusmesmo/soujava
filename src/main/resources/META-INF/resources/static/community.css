@@ -314,6 +314,12 @@ main {
     transform: scale(1.05);
 }
 
+.post-card-image img.default-logo {
+    object-fit: contain;
+    background-color: #f8fafc;
+    padding: 2rem;
+}
+
 
 .post-card::before {
     content: '';
