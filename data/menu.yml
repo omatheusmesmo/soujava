@@ -22,7 +22,7 @@ items:
     path: "/conecte-se"
     icon: "fa-solid fa-comments"
   - title: "Associe-se"
-    path: ""
+    path: "https://eu.soujava.org.br/"
     icon: "fa-solid fa-user-plus"
     target: "_blank"
     styleClass: "btn btn-primary"
