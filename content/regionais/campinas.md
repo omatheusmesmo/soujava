@@ -2,7 +2,7 @@
 title: Campinas
 date: 2015-04-16
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <div class="wp-block-image">
@@ -23,7 +23,7 @@ Com o valioso apoio do SouJava (obrigado!), aqui estão alguns dos membros da or
 
 
 <div class="wp-block-image">
-<figure class="aligncenter is-resized"><a href="/wp-content/uploads/2012/12/478983_415728561832123_1287049969_o.jpg?w=300"><img loading="lazy" decoding="async" width="2048" height="1536" src="/wp-content/uploads/2012/12/478983_415728561832123_1287049969_o.jpg?w=300" alt="SouJava Campinas na Glassfish Party (JavaOneBrasil 2012)" class="wp-image-998" style="width:500px" srcset="/wp-content/uploads/2012/12/478983_415728561832123_1287049969_o.jpg 2048w, /wp-content/uploads/2012/12/478983_415728561832123_1287049969_o-300x225.jpg 300w, /wp-content/uploads/2012/12/478983_415728561832123_1287049969_o-1024x768.jpg 1024w, /wp-content/uploads/2012/12/478983_415728561832123_1287049969_o-768x576.jpg 768w, /wp-content/uploads/2012/12/478983_415728561832123_1287049969_o-1536x1152.jpg 1536w" sizes="auto, (max-width: 2048px) 100vw, 2048px"></a><figcaption class="wp-element-caption">SouJava Campinas na Glassfish Party (JavaOneBrasil 2012). Gilmar, Filipe, Loiane Groner, Cesar Nogueira e Hugo.</figcaption></figure>
+<figure class="aligncenter is-resized"><a href="/wp-content/uploads/2012/12/478983_415728561832123_1287049969_o.jpg"><img loading="lazy" decoding="async" src="/wp-content/uploads/2012/12/478983_415728561832123_1287049969_o.jpg" style="width:500px" alt="SouJava Campinas na Glassfish Party (JavaOneBrasil 2012)" class="wp-image-998"></a><figcaption class="wp-element-caption">SouJava Campinas na Glassfish Party (JavaOneBrasil 2012). Gilmar, Filipe, Loiane Groner, Cesar Nogueira e Hugo.</figcaption></figure>
 </div>
 
 <div class="wp-block-image">

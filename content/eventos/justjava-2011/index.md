@@ -2,7 +2,7 @@
 title: JustJava 2011
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <ul>

@@ -2,7 +2,7 @@
 title: Listas de discussão
 date: 2012-11-02
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 O <a title="Sobre o SouJava" href="/sobre"><strong>SouJava</strong> </a>mantém várias listas, sob a infraestrutura do portal <a title="Página do SouJava no java.net" href="http://java.net/projects/soujava/">java.net</a>, para divulgar informações e responder a dúvidas sobre diversos assuntos ligados a Plataforma Java.<br>

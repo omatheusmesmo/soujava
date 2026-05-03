@@ -2,7 +2,7 @@
 title: São Paulo
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 SouJava São Paulo é o maior <strong><em>JUG</em></strong> (Java User Group) do Estado, provavelmente do país, e você pode ser parte disso sem custo algum!

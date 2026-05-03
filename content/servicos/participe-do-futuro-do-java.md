@@ -2,7 +2,7 @@
 title: Participe do Futuro da Tecnologia Java
 date: 2013-07-18
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 Existem diversas formas de participar do futuro de Java, dentre elas se envolver com um grupo de usuários, participar do <a title="Página do Adopt a JSR no Site do SouJava" href="/servicos/adopt-a-jsr/" target="_blank" rel="noopener">Adopt a JSR</a>, contribuir para um projeto open source como o <a title="Página do OpenJDK" href="http://openjdk.java.net/" target="_blank" rel="noopener">Open JDK</a>. Muita gente pergunta: “Como começar”.<br>

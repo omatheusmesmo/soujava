@@ -2,7 +2,7 @@
 title: Reuniões de Organização
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 A Organização do SouJava é composta de voluntários, e todas as atividades são combinadas em comum acordo entre todas as pessoas que participam do grupo.<br>

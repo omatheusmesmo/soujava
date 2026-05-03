@@ -2,7 +2,7 @@
 title: Brasília
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <p class="has-black-color has-text-color has-link-color has-regular-font-size wp-elements-ba0a5ac172a71a2efbf0893bf068d6e4">SouJava Brasília é parte do maior Java User Group (JUG) do mundo, e você pode ser parte desse grande grupo!!</p>

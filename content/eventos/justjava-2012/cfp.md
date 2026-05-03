@@ -2,7 +2,7 @@
 title: Chamada de Trabalhos JustJava 2012
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 Está aberta a chamada de trabalhos para o <a title="Página do Evento no SouJava.org.br" href="/eventos/justjava-2012/" target="_blank" rel="noopener">JustJava 2012</a>, que será realizado em São Paulo, nos dias <strong>18 e 19 de maio</strong>. O SouJava convida você a apresentar uma palestra ou caso de sucesso no principal evento independente sobre sobre a tecnologia Java no Brasil. Organizado pela Sociedade de Usuários da Tecnologia Java, <a href="/">SouJava</a>, com a realização da Sociedade de Usuários de Informática e Telecomunicações – <a href="http://www.sucesusp.org.br/">Sucesu-SP</a>, o JustJava trazendo sempre os últimos acontecimentos e tendências da tecnologia Java.

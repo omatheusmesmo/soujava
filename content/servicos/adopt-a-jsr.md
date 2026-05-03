@@ -2,7 +2,7 @@
 title: Adopt a JSR
 date: 2013-06-09
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 A Adopt a JSR é uma iniciativa internacional criada pela London Java Community e pelo SouJava, os dois Grupos de Usuários Java que fazem parte do Comitê Executivo (EC) do Java Community Process (JCP). O objetivo dessa iniciativa é aumentar a participação dos grupos de usuários nas Java Specification Requests (JSR), as especificações do JCP.<br>

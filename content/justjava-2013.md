@@ -2,7 +2,7 @@
 title: JustJava 2013
 date: 2013-03-27
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <div><a href="http://www.sucesusp.org.br/mailing2013/Conteudos/20130607/"><img decoding="async" class="alignright" title="Inscreva-se já!" alt="Clique na imagem para se inscrever no evento!" src="http://www.sucesusp.org.br/mailing2013/Conteudos/20130607/Images/just.jpg" width="528" height="268"></a></div>

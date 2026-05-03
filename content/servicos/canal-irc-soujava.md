@@ -2,7 +2,7 @@
 title: 'Canal IRC: #soujava'
 date: 2024-01-01
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 Convidamos você para participar do <strong>canal IRC</strong> do <strong>SouJava</strong> no <a href="http://freenode.net/" target="_blank" rel="noopener"><strong>Freenode</strong></a>.

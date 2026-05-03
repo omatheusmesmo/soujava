@@ -2,7 +2,7 @@
 title: JustJava 2012
 date: 2012-03-22
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <div>O evento Java da Comunidade Brasileira já tem data marcada, e você, Profissional Java Brasileiro, tem várias oportunidades de participar! Fique atento nessa página, que daremos informações atualizadas por aqui!</div>

@@ -2,7 +2,7 @@
 title: Grupo jDuchessBR
 date: 2011-12-08
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 <div><img decoding="async" src="http://www.globalcode.com.br/img/logo_terceiros/jduchessbr-p.jpg" alt="" align="left"></div>

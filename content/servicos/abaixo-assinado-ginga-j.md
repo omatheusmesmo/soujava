@@ -2,7 +2,7 @@
 title: A Favor de Java e Ginga-J no Padrão Brasileiro de TVDigital – Abaixo Assinado
 date: 2012-05-24
 tags: []
-layout: :theme/page
+layout: page
 ---
 
 [googleapps domain=”docs” dir=”spreadsheet/embeddedform” query=”formkey=dFRGeHB0cVJubTRaaFVjX3dJT2t6bUE6MQ” width=”760″ height=”1050″ /]
