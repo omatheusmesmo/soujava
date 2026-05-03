@@ -8,6 +8,7 @@ description: 'SouJava – Sociedade de Usuários da Tecnolgia Java O SouJava é 
   o SouJava é um dos mais ativos e importantes grupos de usuários do mundo. Realiza
   diversas atividades no Brasil e ajuda na organização do movimento Java mundial. '
 tags: SouJava
+layout: post
 ---
 
 <h2>SouJava – Sociedade de Usuários da Tecnolgia Java</h2>

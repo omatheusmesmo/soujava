@@ -9,6 +9,7 @@ description: The Java Community Process (JCP) is a collaborative effort between 
   Agreement (JSPA), which defines the legal terms for participatio
 tags: JCP
 image: /wp-content/uploads/2023/04/image.png
+layout: post
 ---
 
 The Java Community Process (JCP) is a collaborative effort between the Java community and Oracle Corporation to develop and evolve the Java Platform, Standard Edition (Java SE), Java Platform, Enterprise Edition (Jakarta EE), and related technologies.
