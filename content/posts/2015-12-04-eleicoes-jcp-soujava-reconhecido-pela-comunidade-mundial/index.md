@@ -1,4 +1,5 @@
 ---
+link: /2015/12/04/eleicoes-jcp-soujava-reconhecido-pela-comunidade-mundial/
 title: 'Eleições JCP: SouJava reconhecido pela Comunidade Mundial'
 date: '2015-12-04'
 author: thomas-modeneis

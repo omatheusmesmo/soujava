@@ -1,4 +1,5 @@
 ---
+link: /2012/08/02/crie-a-nova-camiseta-do-glassfish/
 title: Crie a nova camiseta do GlassFish
 date: '2012-08-02'
 author: marcelo-de-castro

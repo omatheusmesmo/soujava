@@ -1,4 +1,5 @@
 ---
+link: /2017/01/27/importantes-jsrs-em-public-review/
 title: Importantes JSR’s em Public Review
 date: '2017-01-27'
 author: elder-moraes

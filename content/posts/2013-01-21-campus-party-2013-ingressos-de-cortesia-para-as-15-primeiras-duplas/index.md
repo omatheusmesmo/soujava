@@ -1,4 +1,5 @@
 ---
+link: /2013/01/21/campus-party-2013-ingressos-de-cortesia-para-as-15-primeiras-duplas/
 title: Campus Party 2013 – Ingressos de Cortesia para as 15 primeiras duplas.
 date: '2013-01-21'
 author: thomas-modeneis

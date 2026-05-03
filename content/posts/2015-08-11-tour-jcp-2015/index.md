@@ -1,4 +1,5 @@
 ---
+link: /2015/08/11/tour-jcp-2015/
 title: Tour JCP 2015
 date: '2015-08-11'
 author: otavio-santana

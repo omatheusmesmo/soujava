@@ -1,4 +1,5 @@
 ---
+link: /2013/07/29/soujava-na-qcon-2013/
 title: SouJava na Qcon 2013
 date: '2013-07-29'
 author: otavio-santana

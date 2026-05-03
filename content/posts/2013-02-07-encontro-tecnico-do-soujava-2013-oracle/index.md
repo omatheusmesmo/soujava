@@ -1,4 +1,5 @@
 ---
+link: /2013/02/07/encontro-tecnico-do-soujava-2013-oracle/
 title: Encontro técnico do SouJava 2013 [Oracle]
 date: '2013-02-07'
 author: otavio-santana

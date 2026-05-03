@@ -1,4 +1,5 @@
 ---
+link: /2011/06/09/tdc2011/
 title: 'The Developer’s Conference 2011: Call4Papers'
 date: '2011-06-09'
 author: marcelo-de-castro

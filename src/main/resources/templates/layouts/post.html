@@ -44,11 +44,13 @@
                     {/if}
                 </header>
                 
-                {#if page.data.image}
+                {#let postImage=page.data.getString("image")}
+                {#if postImage}
                 <div class="post-image" style="margin-bottom: 2rem;">
-                    <img src="{page.data.image}" alt="{page.title}" style="max-width: 100%; height: auto; border-radius: 8px;" />
+                    <img src="{postImage}" alt="{page.title}" style="max-width: 100%; height: auto; border-radius: 8px;" />
                 </div>
                 {/if}
+                {/let}
                 
                 <div class="post-content">
                     {page.content.raw}

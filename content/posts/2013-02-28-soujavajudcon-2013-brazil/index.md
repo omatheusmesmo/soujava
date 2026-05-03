@@ -1,4 +1,5 @@
 ---
+link: /2013/02/28/soujavajudcon-2013-brazil/
 title: 'SouJava@JUDCon 2013: Brazil'
 date: '2013-02-28'
 author: marcelo-de-castro

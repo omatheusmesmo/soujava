@@ -1,4 +1,5 @@
 ---
+link: /2013/11/25/pela-democracia-liberdade-de-acesso-a-informacoes-e-pela-manutencao-da-neutralidade-da-rede/
 title: Pela democracia, liberdade de acesso a informações e pela manutenção da Neutralidade
   da Rede
 date: '2013-11-25'

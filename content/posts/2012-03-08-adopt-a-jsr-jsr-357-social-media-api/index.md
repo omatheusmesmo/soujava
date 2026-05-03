@@ -1,4 +1,5 @@
 ---
+link: /2012/03/08/adopt-a-jsr-jsr-357-social-media-api/
 title: 'Adopt a JSR: JSR 357 – Social Media API'
 date: '2012-03-08'
 author: thomas-modeneis

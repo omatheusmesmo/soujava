@@ -1,4 +1,5 @@
 ---
+link: /2014/08/20/red-hat-abre-as-chamadas-de-trabalho-para-a-judcon-brasil-2014/
 title: Red Hat abre as chamadas de trabalho para a JUDCon Brasil 2014
 date: '2014-08-20'
 author: otavio-santana

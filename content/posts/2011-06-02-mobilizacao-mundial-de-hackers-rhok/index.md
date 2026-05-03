@@ -1,4 +1,5 @@
 ---
+link: /2011/06/02/mobilizacao-mundial-de-hackers-rhok/
 title: Mobilização Mundial de Hackers – RHoK
 date: '2011-06-02'
 author: bruno-souza

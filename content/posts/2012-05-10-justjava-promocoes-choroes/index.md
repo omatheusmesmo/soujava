@@ -1,4 +1,5 @@
 ---
+link: /2012/05/10/justjava-promocoes-choroes/
 title: 'JustJava: Promoção dos Chorões!'
 date: '2012-05-10'
 author: marcelo-de-castro

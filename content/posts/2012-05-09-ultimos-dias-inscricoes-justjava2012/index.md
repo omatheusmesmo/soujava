@@ -1,4 +1,5 @@
 ---
+link: /2012/05/09/ultimos-dias-inscricoes-justjava2012/
 title: Últimos dias para inscrições para o JustJava 2012!
 date: '2012-05-09'
 author: marcelo-de-castro

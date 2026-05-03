@@ -1,4 +1,5 @@
 ---
+link: /2014/02/09/qcon-sp-2014-o-soujava-confirma-a-presenca/
 title: 'QCon SP 2014: O SOUJava confirma a presença'
 date: '2014-02-09'
 author: adalberto-zanata

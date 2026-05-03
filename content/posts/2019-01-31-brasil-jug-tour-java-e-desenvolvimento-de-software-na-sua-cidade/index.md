@@ -1,4 +1,5 @@
 ---
+link: /2019/01/31/brasil-jug-tour-java-e-desenvolvimento-de-software-na-sua-cidade/
 title: 'Brasil JUG Tour: Java e Desenvolvimento de Software na Sua Cidade!'
 date: '2019-01-31'
 author: bruno-souza

@@ -1,4 +1,5 @@
 ---
+link: /2016/09/27/soujava-virtual-jug-24/
 title: SouJava + Virtual JUG 24
 date: '2016-09-27'
 author: otavio-santana

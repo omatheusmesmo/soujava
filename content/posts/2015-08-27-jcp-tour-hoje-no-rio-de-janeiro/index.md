@@ -1,4 +1,5 @@
 ---
+link: /2015/08/27/jcp-tour-hoje-no-rio-de-janeiro/
 title: JCP Tour – Hoje no Rio de Janeiro
 date: '2015-08-27'
 author: thomas-modeneis

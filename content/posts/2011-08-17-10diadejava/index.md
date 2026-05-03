@@ -1,4 +1,5 @@
 ---
+link: /2011/08/17/10diadejava/
 title: O 10º É Dia de Java está chegando!
 date: '2011-08-17'
 author: marcelo-de-castro

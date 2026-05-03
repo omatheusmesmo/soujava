@@ -1,4 +1,5 @@
 ---
+link: /2014/05/05/encontro-tecnico-de-maio-oracle/
 title: Encontro técnico de Maio [Oracle]
 date: '2014-05-05'
 author: otavio-santana

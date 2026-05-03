@@ -1,4 +1,5 @@
 ---
+link: /2015/06/13/hoje-encontro-soujava-na-locaweb/
 title: Hoje, encontro SouJava na Locaweb
 date: '2015-06-13'
 author: thomas-modeneis

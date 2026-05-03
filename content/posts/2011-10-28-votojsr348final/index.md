@@ -1,4 +1,5 @@
 ---
+link: /2011/10/28/votojsr348final/
 title: 'SouJava vota na JSR #348 [Final Release]'
 date: '2011-10-28'
 author: marcelo-de-castro

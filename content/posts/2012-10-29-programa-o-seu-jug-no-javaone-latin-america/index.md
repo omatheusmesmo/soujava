@@ -1,4 +1,5 @@
 ---
+link: /2012/10/29/programa-o-seu-jug-no-javaone-latin-america/
 title: 'Programa: o seu JUG no JavaOne Latin America'
 date: '2012-10-29'
 author: otavio-santana

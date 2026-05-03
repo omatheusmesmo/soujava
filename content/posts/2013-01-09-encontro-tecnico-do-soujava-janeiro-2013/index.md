@@ -1,4 +1,5 @@
 ---
+link: /2013/01/09/encontro-tecnico-do-soujava-janeiro-2013/
 title: Encontro Técnico do SouJava Janeiro 2013
 date: '2013-01-09'
 author: otavio-santana

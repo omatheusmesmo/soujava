@@ -1,4 +1,5 @@
 ---
+link: /2013/03/07/encontro-tecnico-do-soujava-2013-paypal/
 title: Encontro técnico do SouJava 2013 [PayPal]
 date: '2013-03-07'
 author: otavio-santana

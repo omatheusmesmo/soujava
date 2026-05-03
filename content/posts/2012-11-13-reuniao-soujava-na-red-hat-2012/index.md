@@ -1,4 +1,5 @@
 ---
+link: /2012/11/13/reuniao-soujava-na-red-hat-2012/
 title: Reunião SouJava na Red Hat 2012
 date: '2012-11-13'
 author: otavio-santana

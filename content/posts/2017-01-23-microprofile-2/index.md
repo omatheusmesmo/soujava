@@ -1,4 +1,5 @@
 ---
+link: /2017/01/23/microprofile-2/
 title: Primeiro encontro técnico 2017[Especial MicroProfile]
 date: '2017-01-23'
 author: otavio-santana

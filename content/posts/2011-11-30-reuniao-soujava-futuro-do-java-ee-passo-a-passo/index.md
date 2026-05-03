@@ -1,4 +1,5 @@
 ---
+link: /2011/11/30/reuniao-soujava-futuro-do-java-ee-passo-a-passo/
 title: 'Reunião SouJava: Futuro do Java EE Passo-a-Passo'
 date: '2011-11-30'
 author: marcelo-de-castro

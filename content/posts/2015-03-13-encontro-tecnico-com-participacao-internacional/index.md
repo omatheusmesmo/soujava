@@ -1,4 +1,5 @@
 ---
+link: /2015/03/13/encontro-tecnico-com-participacao-internacional/
 title: Encontro Técnico com participação internacional
 date: '2015-03-13'
 author: marcelo-de-castro

@@ -1,4 +1,5 @@
 ---
+link: /2016/10/18/microprofile/
 title: Encontro técnico de Outubro[Microprofile, online]
 date: '2016-10-18'
 author: otavio-santana

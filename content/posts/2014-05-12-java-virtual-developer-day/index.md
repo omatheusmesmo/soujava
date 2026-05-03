@@ -1,4 +1,5 @@
 ---
+link: /2014/05/12/java-virtual-developer-day/
 title: Java Virtual Developer Day
 date: '2014-05-12'
 author: adalberto-zanata

@@ -1,4 +1,5 @@
 ---
+link: /2015/11/17/titulo-encontro-tecnico-do-soujava-novembro/
 title: 'Título:   Encontro Técnico do SouJava Novembro[online]'
 date: '2015-11-17'
 author: otavio-santana

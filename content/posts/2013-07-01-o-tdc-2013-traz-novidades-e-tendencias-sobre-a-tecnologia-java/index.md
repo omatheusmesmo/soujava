@@ -1,4 +1,5 @@
 ---
+link: /2013/07/01/o-tdc-2013-traz-novidades-e-tendencias-sobre-a-tecnologia-java/
 title: O TDC 2013 traz novidades e tendências sobre a tecnologia Java
 date: '2013-07-01'
 author: otavio-santana

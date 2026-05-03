@@ -1,4 +1,5 @@
 ---
+link: /2014/05/29/cafe-brasil-2014-aberta-a-chamada-de-trabalhos/
 title: 'Café Brasil 2014: Aberta a chamada de trabalhos'
 date: '2014-05-29'
 author: otavio-santana

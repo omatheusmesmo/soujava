@@ -1,4 +1,5 @@
 ---
+link: /2015/11/16/devoxxma-architectures-for-iot-based-on-real-projects-from-arduino-in-sailboats-to-complex-linux-smart-helmet/
 title: 'DevoxxMA – Architectures for IoT based on real projects: from Arduino in sailboats
   to complex Linux smart helmet'
 date: '2015-11-16'

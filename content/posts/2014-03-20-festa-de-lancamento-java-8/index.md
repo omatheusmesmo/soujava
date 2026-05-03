@@ -1,4 +1,5 @@
 ---
+link: /2014/03/20/festa-de-lancamento-java-8/
 title: Festa de Lançamento do Java 8
 date: '2014-03-20'
 author: otavio-santana

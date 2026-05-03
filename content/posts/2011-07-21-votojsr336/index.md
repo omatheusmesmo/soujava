@@ -1,4 +1,5 @@
 ---
+link: /2011/07/21/votojsr336/
 title: 'SouJava vota  nas JSRs #336, #334, #203 e #292'
 date: '2011-07-21'
 author: marcelo-de-castro

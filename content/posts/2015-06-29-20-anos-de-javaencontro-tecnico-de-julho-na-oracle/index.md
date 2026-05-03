@@ -1,4 +1,5 @@
 ---
+link: /2015/06/29/20-anos-de-javaencontro-tecnico-de-julho-na-oracle/
 title: 20 anos de Java[Encontro técnico de Julho na Oracle]
 date: '2015-06-29'
 author: otavio-santana

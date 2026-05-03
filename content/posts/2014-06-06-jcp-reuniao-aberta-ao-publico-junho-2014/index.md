@@ -1,4 +1,5 @@
 ---
+link: /2014/06/06/jcp-reuniao-aberta-ao-publico-junho-2014/
 title: 'JCP: reunião aberta ao público'
 date: '2014-06-06'
 author: adalberto-zanata

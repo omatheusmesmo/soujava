@@ -1,4 +1,5 @@
 ---
+link: /2016/03/21/encontro-tomitribe/
 title: Encontro técnico 2016 Tomitribe
 date: '2016-03-21'
 author: otavio-santana

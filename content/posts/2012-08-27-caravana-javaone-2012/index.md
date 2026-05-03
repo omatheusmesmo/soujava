@@ -1,4 +1,5 @@
 ---
+link: /2012/08/27/caravana-javaone-2012/
 title: Caravana JavaOne 2012
 date: '2012-08-27'
 author: marcelo-de-castro

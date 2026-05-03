@@ -1,4 +1,5 @@
 ---
+link: /2013/10/16/reuniao-tecnica-soujava-outubrored-hat/
 title: Reunião técnica SouJava Outubro[Red Hat]
 date: '2013-10-16'
 author: otavio-santana

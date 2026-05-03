@@ -1,4 +1,5 @@
 ---
+link: /2015/05/08/encontro-tecnico-para-colaboradores-do-serpro/
 title: Encontro técnico para colaboradores do SERPRO
 date: '2015-05-08'
 author: marcelo-de-castro

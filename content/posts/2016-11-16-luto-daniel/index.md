@@ -1,4 +1,5 @@
 ---
+link: /2016/11/16/luto-daniel/
 title: SouJava está de luto com o Daniel deOliveira
 date: '2016-11-16'
 author: otavio-santana

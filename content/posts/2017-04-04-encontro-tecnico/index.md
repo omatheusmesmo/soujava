@@ -1,4 +1,5 @@
 ---
+link: /2017/04/04/encontro-tecnico/
 title: Encontro técnico do SouJava de Abril Carreira
 date: '2017-04-04'
 author: otavio-santana

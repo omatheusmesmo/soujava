@@ -1,4 +1,5 @@
 ---
+link: /2011/08/17/votojsr350/
 title: 'SouJava vota na JSR #350'
 date: '2011-08-17'
 author: marcelo-de-castro

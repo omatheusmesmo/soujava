@@ -1,4 +1,5 @@
 ---
+link: /2011/11/08/geek-bike-ride-2011-4122011-domingo-7h/
 title: Geek Bike Ride 2011 – 4/12/2011, Domingo – 7h
 date: '2011-11-08'
 author: thomas-modeneis

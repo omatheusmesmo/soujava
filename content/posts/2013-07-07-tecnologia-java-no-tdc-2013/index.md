@@ -1,4 +1,5 @@
 ---
+link: /2013/07/07/tecnologia-java-no-tdc-2013/
 title: Tecnologia Java no TDC 2013
 date: '2013-07-07'
 author: bruno-souza

@@ -1,4 +1,5 @@
 ---
+link: /2011/11/17/adopt-a-jsr/
 title: Adopt a JSR
 date: '2011-11-17'
 author: marcelo-de-castro

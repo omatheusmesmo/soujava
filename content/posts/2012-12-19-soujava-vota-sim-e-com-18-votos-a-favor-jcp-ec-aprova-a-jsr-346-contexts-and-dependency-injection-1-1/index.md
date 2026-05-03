@@ -1,4 +1,5 @@
 ---
+link: /2012/12/19/soujava-vota-sim-e-com-18-votos-a-favor-jcp-ec-aprova-a-jsr-346-contexts-and-dependency-injection-1-1/
 title: 'SouJava vota sim e com 18 votos a favor JCP-EC aprova a JSR #346 – Contexts
   and Dependency Injection 1.1'
 date: '2012-12-19'

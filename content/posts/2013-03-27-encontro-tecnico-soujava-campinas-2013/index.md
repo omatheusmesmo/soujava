@@ -1,4 +1,5 @@
 ---
+link: /2013/03/27/encontro-tecnico-soujava-campinas-2013/
 title: Encontro Técnico SouJava Campinas 2013
 date: '2013-03-27'
 author: otavio-santana

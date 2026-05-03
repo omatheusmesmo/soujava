@@ -1,4 +1,5 @@
 ---
+link: /2014/09/30/apache-tomee-ganha-o-dukes-choice-2014/
 title: Apache TomEE ganha o Duke’s Choice 2014
 date: '2014-09-30'
 author: otavio-santana

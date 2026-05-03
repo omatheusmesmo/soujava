@@ -1,4 +1,5 @@
 ---
+link: /2014/09/13/red-hat-publica-agenda-do-judcon-brazil2014/
 title: Red Hat publica agenda do JUDCon Brazil:2014
 date: '2014-09-13'
 author: otavio-santana

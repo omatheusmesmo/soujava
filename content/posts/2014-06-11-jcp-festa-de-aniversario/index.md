@@ -1,4 +1,5 @@
 ---
+link: /2014/06/11/jcp-festa-de-aniversario/
 title: 'JCP: Festa de Aniversário'
 date: '2014-06-11'
 author: otavio-santana

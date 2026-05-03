@@ -1,4 +1,5 @@
 ---
+link: /2018/02/19/tdc-floripa-2018-call-4-papers-encerra-hoje/
 title: 'TDC Floripa 2018: Call 4 Papers encerra hoje!'
 date: '2018-02-19'
 author: elder-moraes

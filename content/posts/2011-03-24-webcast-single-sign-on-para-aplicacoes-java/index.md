@@ -1,4 +1,5 @@
 ---
+link: /2011/03/24/webcast-single-sign-on-para-aplicacoes-java/
 title: 'Webcast: Single Sign-on para Aplicações Java'
 date: '2011-03-24'
 author: bruno-souza

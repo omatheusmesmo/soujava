@@ -1,4 +1,5 @@
 ---
+link: /2012/01/13/blackout-sou-java-stopped-they-must-be-on-this-all-depends/
 title: Blackout SouJava – Stopped they must be; on this all depends.
 date: '2012-01-13'
 author: thomas-modeneis

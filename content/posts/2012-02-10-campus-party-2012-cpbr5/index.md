@@ -1,4 +1,5 @@
 ---
+link: /2012/02/10/campus-party-2012-cpbr5/
 title: Campus Party – 2012 – cpbr#5
 date: '2012-02-10'
 author: thomas-modeneis

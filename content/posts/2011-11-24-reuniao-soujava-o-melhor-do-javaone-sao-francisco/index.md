@@ -1,4 +1,5 @@
 ---
+link: /2011/11/24/reuniao-soujava-o-melhor-do-javaone-sao-francisco/
 title: 'Reunião SouJava: O Melhor do JavaOne São Francisco'
 date: '2011-11-24'
 author: marcelo-de-castro

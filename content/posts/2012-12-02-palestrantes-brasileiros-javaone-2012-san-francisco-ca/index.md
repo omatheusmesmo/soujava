@@ -1,4 +1,5 @@
 ---
+link: /2012/12/02/palestrantes-brasileiros-javaone-2012-san-francisco-ca/
 title: Palestrantes Brasileiros no JavaOne 2012 San Francisco – CA
 date: '2012-12-02'
 author: thomas-modeneis

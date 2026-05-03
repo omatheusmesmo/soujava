@@ -1,4 +1,5 @@
 ---
+link: /2017/01/18/jcp-1o-face-to-face-em-2017/
 title: 'JCP: 1º“Face to Face” em 2017'
 date: '2017-01-18'
 author: elder-moraes

@@ -1,4 +1,5 @@
 ---
+link: /2011/06/06/rhok3-sao-paulo-segundo-dia/
 title: RHoK#3 São Paulo – Segundo Dia
 date: '2011-06-06'
 author: thomas-modeneis

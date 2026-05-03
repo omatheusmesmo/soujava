@@ -1,4 +1,5 @@
 ---
+link: /2014/02/09/devoxx4kids-brasil-uma-tarde-inteirinha-de-diversao-e-aprendizado/
 title: Devoxx4Kids Brasil – Uma tarde inteirinha de diversão e aprendizado
 date: '2014-02-09'
 author: adalberto-zanata

@@ -1,4 +1,5 @@
 ---
+link: /2011/10/21/respostaconsultapublicaginga/
 title: Resposta do SouJava à consulta pública (GINGA)
 date: '2011-10-21'
 author: marcelo-de-castro

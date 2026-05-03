@@ -1,4 +1,5 @@
 ---
+link: /2015/07/06/e-amanha-reactive-programming-e-concorrencia-em-java-sp/
 title: É Amanhã – Reactive programming e Concorrência em Java – SP
 date: '2015-07-06'
 author: thomas-modeneis

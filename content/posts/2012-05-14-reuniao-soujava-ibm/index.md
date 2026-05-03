@@ -1,4 +1,5 @@
 ---
+link: /2012/05/14/reuniao-soujava-ibm/
 title: Reunião SouJava na IBM pré-JustJava 2012
 date: '2012-05-14'
 author: marcelo-de-castro

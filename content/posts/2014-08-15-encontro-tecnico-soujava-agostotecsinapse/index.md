@@ -1,4 +1,5 @@
 ---
+link: /2014/08/15/encontro-tecnico-soujava-agostotecsinapse/
 title: 'Encontro técnico SouJava: Agosto[TecSinapse]'
 date: '2014-08-15'
 author: otavio-santana

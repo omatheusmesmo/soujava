@@ -1,4 +1,5 @@
 ---
+link: /2011/04/14/justjava-primeiras-palestras/
 title: JustJava – Primeiras Palestras
 date: '2011-04-14'
 author: bruno-souza

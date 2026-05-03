@@ -1,4 +1,5 @@
 ---
+link: /2011/07/04/lanctojava7/
 title: Lançamento do Java7 na Trilha Java (TDC)
 date: '2011-07-04'
 author: marcelo-de-castro

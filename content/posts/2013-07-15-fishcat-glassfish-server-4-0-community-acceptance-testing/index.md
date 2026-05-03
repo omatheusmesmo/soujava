@@ -1,4 +1,5 @@
 ---
+link: /2013/07/15/fishcat-glassfish-server-4-0-community-acceptance-testing/
 title: FishCAT – GlassFish Server 4.0 Community Acceptance Testing
 date: '2013-07-15'
 author: thomas-modeneis

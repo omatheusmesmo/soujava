@@ -1,4 +1,5 @@
 ---
+link: /2014/03/14/lancamento-do-java-8/
 title: Lançamento do Java 8
 date: '2014-03-14'
 author: marcelo-de-castro

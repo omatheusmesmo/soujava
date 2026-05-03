@@ -1,4 +1,5 @@
 ---
+link: /2013/04/23/reuniao-tecnica-soujavaabril-2013/
 title: Reunião Técnica SouJava[Abril 2013]
 date: '2013-04-23'
 author: otavio-santana

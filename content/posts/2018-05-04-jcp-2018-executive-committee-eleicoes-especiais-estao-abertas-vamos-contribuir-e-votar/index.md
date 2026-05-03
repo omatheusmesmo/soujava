@@ -1,4 +1,5 @@
 ---
+link: /2018/05/04/jcp-2018-executive-committee-eleicoes-especiais-estao-abertas-vamos-contribuir-e-votar/
 title: '[JCP] 2018 Executive Committee Eleições Especiais estão abertas. Vamos contribuir
   e Votar!'
 date: '2018-05-04'

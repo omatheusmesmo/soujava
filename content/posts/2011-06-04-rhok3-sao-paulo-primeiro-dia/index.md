@@ -1,4 +1,5 @@
 ---
+link: /2011/06/04/rhok3-sao-paulo-primeiro-dia/
 title: RHoK#3 São Paulo – Primeiro Dia
 date: '2011-06-04'
 author: thomas-modeneis

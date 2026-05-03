@@ -1,4 +1,5 @@
 ---
+link: /2015/03/04/soujava-no-devoxx4kids-em-sao-paulo/
 title: SouJava no Devoxx4Kids  em São Paulo
 date: '2015-03-04'
 author: marcelo-de-castro

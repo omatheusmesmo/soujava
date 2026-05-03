@@ -1,4 +1,5 @@
 ---
+link: /2020/02/26/soujava-comunidades-java-e-o-que-voce-tem-a-ver-com-isso/
 title: SouJava, comunidades Java e o que você tem a ver com isso?
 date: '2020-02-26'
 author: paula-santana

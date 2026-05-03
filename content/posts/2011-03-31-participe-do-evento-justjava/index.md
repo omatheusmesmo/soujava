@@ -1,4 +1,5 @@
 ---
+link: /2011/03/31/participe-do-evento-justjava/
 title: Participe do Evento JustJava
 date: '2011-03-31'
 author: bruno-souza

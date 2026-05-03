@@ -1,4 +1,5 @@
 ---
+link: /2012/01/30/justjava2012cfp/
 title: Aberta a Chamada de trabalhos para o JustJava 2012
 date: '2012-01-30'
 author: marcelo-de-castro

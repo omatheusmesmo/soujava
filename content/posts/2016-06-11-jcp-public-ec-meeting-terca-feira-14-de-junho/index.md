@@ -1,4 +1,5 @@
 ---
+link: /2016/06/11/jcp-public-ec-meeting-terca-feira-14-de-junho/
 title: JCP Public EC Meeting – Terça feira – 14 de Junho
 date: '2016-06-11'
 author: thomas-modeneis

@@ -1,4 +1,5 @@
 ---
+link: /2020/07/13/soujava-celebra-25-anos-com-um-evento-online-gratuito/
 title: SouJava Celebra 25 anos com um evento online Gratuito
 date: '2020-07-13'
 author: otavio-santana

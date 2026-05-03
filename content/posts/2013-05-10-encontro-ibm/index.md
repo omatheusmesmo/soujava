@@ -1,4 +1,5 @@
 ---
+link: /2013/05/10/encontro-ibm/
 title: Encontro do SouJava na IBM
 date: '2013-05-10'
 author: marcelo-de-castro

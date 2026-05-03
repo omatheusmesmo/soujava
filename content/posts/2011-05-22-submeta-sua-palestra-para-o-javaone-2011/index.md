@@ -1,4 +1,5 @@
 ---
+link: /2011/05/22/submeta-sua-palestra-para-o-javaone-2011/
 title: Submeta sua palestra para o JavaOne 2011 em São Francisco – a gente ajuda!
 date: '2011-05-22'
 author: bruno-souza

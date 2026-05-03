@@ -1,4 +1,5 @@
 ---
+link: /2013/06/17/encontro-tecnico-soujavaintel/
 title: Encontro Técnico SouJava[Intel]
 date: '2013-06-17'
 author: otavio-santana

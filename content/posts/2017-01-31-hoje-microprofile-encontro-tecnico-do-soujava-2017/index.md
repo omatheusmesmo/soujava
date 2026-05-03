@@ -1,4 +1,5 @@
 ---
+link: /2017/01/31/hoje-microprofile-encontro-tecnico-do-soujava-2017/
 title: Hoje – MicroProfile –  Encontro técnico do SouJava 2017
 date: '2017-01-31'
 author: thomas-modeneis

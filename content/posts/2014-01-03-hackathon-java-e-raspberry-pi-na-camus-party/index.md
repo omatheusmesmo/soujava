@@ -1,4 +1,5 @@
 ---
+link: /2014/01/03/hackathon-java-e-raspberry-pi-na-camus-party/
 title: Hackathon de Java e Raspberry Pi na Campus Party
 date: '2014-01-03'
 author: marcelo-de-castro

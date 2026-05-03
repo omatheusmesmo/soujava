@@ -1,4 +1,5 @@
 ---
+link: /2012/12/05/james-gosling-java-community-keynote-javaone-2012/
 title: James Gosling – Java Community Keynote – JavaOne 2012
 date: '2012-12-05'
 author: thomas-modeneis

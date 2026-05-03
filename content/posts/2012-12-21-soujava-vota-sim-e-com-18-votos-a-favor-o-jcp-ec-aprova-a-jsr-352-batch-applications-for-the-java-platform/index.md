@@ -1,4 +1,5 @@
 ---
+link: /2012/12/21/soujava-vota-sim-e-com-18-votos-a-favor-o-jcp-ec-aprova-a-jsr-352-batch-applications-for-the-java-platform/
 title: 'SouJava vota Sim e com 18 votos a favor o JCP-EC aprova a JSR #352 Batch Applications
   for the Java Platform'
 date: '2012-12-21'

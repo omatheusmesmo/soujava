@@ -1,4 +1,5 @@
 ---
+link: /2023/04/27/what-is-the-java-community-process-jcp/
 title: What is the Java Community Process (JCP)?
 date: '2023-04-27'
 author: rafael-del-nero

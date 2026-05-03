@@ -1,4 +1,5 @@
 ---
+link: /2013/05/23/reuniao-do-adopt-a-jsr-dia-31-de-maio/
 title: Reuniao do Adopt-a-JSR dia 31 de Maio
 date: '2013-05-23'
 author: thomas-modeneis

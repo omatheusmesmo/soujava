@@ -1,4 +1,5 @@
 ---
+link: /2012/09/19/encontro-soujava/
 title: Encontro SouJava
 date: '2012-09-19'
 author: marcelo-de-castro

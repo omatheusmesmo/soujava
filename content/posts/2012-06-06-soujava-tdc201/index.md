@@ -1,4 +1,5 @@
 ---
+link: /2012/06/06/soujava-tdc201/
 title: SouJava no TDC 2012
 date: '2012-06-06'
 author: marcelo-de-castro

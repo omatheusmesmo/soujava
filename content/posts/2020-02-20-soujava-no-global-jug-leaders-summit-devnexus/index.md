@@ -1,4 +1,5 @@
 ---
+link: /2020/02/20/soujava-no-global-jug-leaders-summit-devnexus/
 title: SouJava no Global JUG Leaders Summit @Devnexus
 date: '2020-02-20'
 author: elder-moraes

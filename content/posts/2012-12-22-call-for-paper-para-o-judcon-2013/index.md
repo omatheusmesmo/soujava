@@ -1,4 +1,5 @@
 ---
+link: /2012/12/22/call-for-paper-para-o-judcon-2013/
 title: Call for paper para o JUDCon 2013
 date: '2012-12-22'
 author: otavio-santana

@@ -1,4 +1,5 @@
 ---
+link: /2014/03/27/como-foi-a-festa-de-lancamento-do-java-8/
 title: Como foi a festa de Lançamento do Java 8
 date: '2014-03-27'
 author: marcelo-de-castro

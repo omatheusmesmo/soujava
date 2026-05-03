@@ -1,4 +1,5 @@
 ---
+link: /2013/08/28/encontro-tecnico-soujavacassandra-trip-brasil/
 title: Encontro Técnico SouJava[Cassandra Trip Brasil]
 date: '2013-08-28'
 author: otavio-santana

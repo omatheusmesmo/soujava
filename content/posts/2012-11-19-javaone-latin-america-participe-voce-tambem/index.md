@@ -1,4 +1,5 @@
 ---
+link: /2012/11/19/javaone-latin-america-participe-voce-tambem/
 title: 'JavaOne Latin America: Participe você também!'
 date: '2012-11-19'
 author: otavio-santana

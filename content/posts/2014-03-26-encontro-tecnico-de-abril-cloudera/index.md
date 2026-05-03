@@ -1,4 +1,5 @@
 ---
+link: /2014/03/26/encontro-tecnico-de-abril-cloudera/
 title: Encontro técnico de abril [Cloudera]
 date: '2014-03-26'
 author: otavio-santana

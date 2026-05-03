@@ -1,4 +1,5 @@
 ---
+link: /2013/08/07/reuniao-soujava-java-no-mundo-de-cloud-computing/
 title: 'Reuniao SouJava: Java no mundo de Cloud Computing'
 date: '2013-08-07'
 author: otavio-santana

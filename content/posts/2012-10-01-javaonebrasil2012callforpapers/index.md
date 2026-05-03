@@ -1,4 +1,5 @@
 ---
+link: /2012/10/01/javaonebrasil2012callforpapers/
 title: 'Java One Brasil 2012: Call for Papers'
 date: '2012-10-01'
 author: marcelo-de-castro

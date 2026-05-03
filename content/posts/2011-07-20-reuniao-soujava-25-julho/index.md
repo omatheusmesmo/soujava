@@ -1,4 +1,5 @@
 ---
+link: /2011/07/20/reuniao-soujava-25-julho/
 title: 'Reunião SouJava – Arquitetando para a Nuvem: melhores práticas'
 date: '2011-07-20'
 author: bruno-souza

@@ -1,4 +1,5 @@
 ---
+link: /2012/05/16/reuniao-do-jcp-no-brasil/
 title: Reunião do Comitê Executivo do JCP no Brasil
 date: '2012-05-16'
 author: marcelo-de-castro

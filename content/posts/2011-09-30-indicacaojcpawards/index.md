@@ -1,4 +1,5 @@
 ---
+link: /2011/09/30/indicacaojcpawards/
 title: SouJava indicado para o JCP Awards
 date: '2011-09-30'
 author: marcelo-de-castro

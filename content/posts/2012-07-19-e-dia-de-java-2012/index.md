@@ -1,4 +1,5 @@
 ---
+link: /2012/07/19/e-dia-de-java-2012/
 title: É dia de Java 2012
 date: '2012-07-19'
 author: marcelo-de-castro

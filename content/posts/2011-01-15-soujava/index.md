@@ -1,4 +1,5 @@
 ---
+link: /2011/01/15/soujava/
 title: Bem-vindo/a ao SouJava!
 date: '2011-01-15'
 author: bruno-souza

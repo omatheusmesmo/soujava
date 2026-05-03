@@ -1,4 +1,5 @@
 ---
+link: /2016/03/08/c4p-j1-br/
 title: Aberto o C4P para o JavaOne Latin America 2016
 date: '2016-03-08'
 author: otavio-santana

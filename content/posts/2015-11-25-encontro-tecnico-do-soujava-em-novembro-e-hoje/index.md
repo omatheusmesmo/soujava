@@ -1,4 +1,5 @@
 ---
+link: /2015/11/25/encontro-tecnico-do-soujava-em-novembro-e-hoje/
 title: Encontro Técnico do SouJava em Novembro (é Hoje)
 date: '2015-11-25'
 author: thomas-modeneis

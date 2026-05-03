@@ -1,4 +1,5 @@
 ---
+link: /2013/04/16/as-primeiras-palestras-do-justjava-2013/
 title: As Primeiras Palestras do JustJava 2013
 date: '2013-04-16'
 author: marcelo-de-castro

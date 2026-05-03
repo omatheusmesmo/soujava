@@ -1,4 +1,5 @@
 ---
+link: /2016/11/08/encontro-novembro/
 title: Encontro técnico de Novembro
 date: '2016-11-08'
 author: otavio-santana

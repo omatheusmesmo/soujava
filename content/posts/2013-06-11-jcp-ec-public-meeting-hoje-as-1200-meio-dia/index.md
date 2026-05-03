@@ -1,4 +1,5 @@
 ---
+link: /2013/06/11/jcp-ec-public-meeting-hoje-as-1200-meio-dia/
 title: JCP EC Public Meeting Hoje as 12:00 (Meio dia)
 date: '2013-06-11'
 author: thomas-modeneis

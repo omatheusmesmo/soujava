@@ -1,4 +1,5 @@
 ---
+link: /2015/07/14/encontro-tecnico-de-agosto-microsoft/
 title: Encontro Técnico de Agosto [Microsoft]
 date: '2015-07-14'
 author: otavio-santana

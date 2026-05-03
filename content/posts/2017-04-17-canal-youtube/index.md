@@ -1,4 +1,5 @@
 ---
+link: /2017/04/17/canal-youtube/
 title: Quiz para quem Manja de Java! [novo Canal do SouJava]
 date: '2017-04-17'
 author: otavio-santana

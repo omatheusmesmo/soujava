@@ -1,4 +1,5 @@
 ---
+link: /2013/02/04/submissao-de-palestras-para-o-justjava-2013/
 title: Submissão de Palestras para o JustJava 2013
 date: '2013-02-04'
 author: otavio-santana

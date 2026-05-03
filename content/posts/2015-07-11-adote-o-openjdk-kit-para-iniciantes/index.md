@@ -1,4 +1,5 @@
 ---
+link: /2015/07/11/adote-o-openjdk-kit-para-iniciantes/
 title: Adote o OpenJDK – Kit para iniciantes
 date: '2015-07-11'
 author: thomas-modeneis

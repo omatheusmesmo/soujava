@@ -1,4 +1,5 @@
 ---
+link: /2012/10/24/workshop-intro-scrumtoys/
 title: Workshop de Introdução ao Projeto ScrumToys
 date: '2012-10-24'
 author: marcelo-de-castro

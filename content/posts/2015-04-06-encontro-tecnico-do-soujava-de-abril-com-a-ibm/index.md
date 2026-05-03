@@ -1,4 +1,5 @@
 ---
+link: /2015/04/06/encontro-tecnico-do-soujava-de-abril-com-a-ibm/
 title: Encontro técnico do SouJava de abril com a IBM
 date: '2015-04-06'
 author: otavio-santana

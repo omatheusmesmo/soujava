@@ -1,4 +1,5 @@
 ---
+link: /2018/12/20/java-continua-livre-e-gratis/
 title: Java Continua Livre (e Grátis)
 date: '2018-12-20'
 author: elder-moraes

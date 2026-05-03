@@ -1,4 +1,5 @@
 ---
+link: /2014/02/17/lancamento-mundial-do-wildfly-8/
 title: Lançamento Mundial do WildFly 8 (Servidor de Aplicação Java EE 7 da Red Hat)
 date: '2014-02-17'
 author: marcelo-de-castro

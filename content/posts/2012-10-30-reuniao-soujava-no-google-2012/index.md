@@ -1,4 +1,5 @@
 ---
+link: /2012/10/30/reuniao-soujava-no-google-2012/
 title: Reunião Soujava no Google 2012
 date: '2012-10-30'
 author: otavio-santana

@@ -1,4 +1,5 @@
 ---
+link: /2015/05/26/javaone-brasil-2015/
 title: JavaOne Latin America 2015
 date: '2015-05-26'
 author: adalberto-zanata

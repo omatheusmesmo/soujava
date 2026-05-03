@@ -1,4 +1,5 @@
 ---
+link: /2015/04/07/grupos-de-usuarios-java-america-latina/
 title: Grupos de Usuarios Java America Latina
 date: '2015-04-07'
 author: marcelo-de-castro

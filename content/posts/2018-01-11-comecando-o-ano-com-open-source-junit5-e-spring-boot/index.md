@@ -1,4 +1,5 @@
 ---
+link: /2018/01/11/comecando-o-ano-com-open-source-junit5-e-spring-boot/
 title: Começando o ano com Open source, Junit5 e Spring Boot
 date: '2018-01-11'
 author: otavio-santana

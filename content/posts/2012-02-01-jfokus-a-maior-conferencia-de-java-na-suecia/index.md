@@ -1,4 +1,5 @@
 ---
+link: /2012/02/01/jfokus-a-maior-conferencia-de-java-na-suecia/
 title: Jfokus – A maior conferencia de Java na Suécia
 date: '2012-02-01'
 author: thomas-modeneis

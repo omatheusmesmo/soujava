@@ -1,4 +1,5 @@
 ---
+link: /2015/11/18/devoxxma-providing-eyes-ears-and-a-mouth-to-your-iot-project/
 title: DevoxxMA – Providing Eyes, Ears, and a Mouth to Your IoT Project
 date: '2015-11-18'
 author: thomas-modeneis

@@ -1,4 +1,5 @@
 ---
+link: /2016/01/17/jcp-tour-2016/
 title: JCP Tour 2016
 date: '2016-01-17'
 author: otavio-santana

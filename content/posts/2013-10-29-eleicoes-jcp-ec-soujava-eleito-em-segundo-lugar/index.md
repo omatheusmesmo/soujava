@@ -1,4 +1,5 @@
 ---
+link: /2013/10/29/eleicoes-jcp-ec-soujava-eleito-em-segundo-lugar/
 title: Eleições JCP EC – SouJava eleito em segundo lugar
 date: '2013-10-29'
 author: thomas-modeneis
