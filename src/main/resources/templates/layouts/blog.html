@@ -36,19 +36,30 @@
             <div class="blog-posts">
                 {#for post in site.collections.posts}
                 <article class="post-card">
-                    <h2><a href="{post.url}">{post.title}</a></h2>
-                    {#if post.date}
-                    <div class="post-meta">
-                        <time datetime="{post.date}">{post.date}</time>
-                        {#if post.data.author}
-                        <span class="author">por {post.data.author}</span>
-                        {/if}
+                    {#let postImage=post.data.getString("image")}
+                    {#if postImage}
+                    <div class="post-card-image">
+                        <a href="{post.url}">
+                            <img src="{postImage}" alt="{post.title}" loading="lazy">
+                        </a>
                     </div>
                     {/if}
-                    {#if post.description}
-                    <p>{post.description}</p>
-                    {/if}
-                    <a href="{post.url}" class="btn btn-secondary">Leia mais</a>
+                    {/let}
+                    <div class="post-card-body">
+                        <h2><a href="{post.url}">{post.title}</a></h2>
+                        {#if post.date}
+                        <div class="post-meta">
+                            <time datetime="{post.date}">{post.date}</time>
+                            {#if post.data.author}
+                            <span class="author">por {post.data.author}</span>
+                            {/if}
+                        </div>
+                        {/if}
+                        {#if post.description}
+                        <p>{post.description}</p>
+                        {/if}
+                        <a href="{post.url}" class="btn btn-secondary">Leia mais</a>
+                    </div>
                 </article>
                 {/for}
             </div>
