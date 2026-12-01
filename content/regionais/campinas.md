@@ -41,7 +41,7 @@ Com o valioso apoio do SouJava (obrigado!), aqui estão alguns dos membros da or
 
 <div>
 <ul>
-<li>Participar do programa <a href="/servicos/adopt-a-jsr/">Adopt a JSR</a></li>
+<li>Participar do programa <a href="/2011/11/17/adopt-a-jsr/">Adopt a JSR</a></li>
 <li>Ajudar na alocação de salas para a realização das reuniões.</li>
 <li>Palestrar sobre temas ligados a Java.</li>
 <li>Identificar e convidar palestrantes para as reuniões regulares.</li>
@@ -78,11 +78,11 @@ Com o valioso apoio do SouJava (obrigado!), aqui estão alguns dos membros da or
 
 
 
-<li>Acompanhe nossa lista de discussão por e-mail: <a href="/cdn-cgi/l/email-protection#ed838299848e848c9ec08e8c809d84838c9ead9e8298878c9b8cc38a9f82989d9ec38482" target="_blank" rel="noopener noreferrer"><span class="__cf_email__" data-cfemail="ef81809b868c868e9cc28c8e829f86818e9caf9c809a858e998ec1889d809a9f9cc18680">[email protected]</span></a> (Lista aberta para discussão de temas relacionados ao SouJava Campinas. Se inscreva pelo link: <a href="https://soujava.groups.io/g/noticias-campinas/" target="_blank" rel="noopener noreferrer">https://soujava.groups.io/g/noticias-campinas/</a>)</li>
+<li>Acompanhe nossa lista de discussão por e-mail: <a href="mailto:noticias-campinas@soujava.groups.io">noticias-campinas@soujava.groups.io</a> (Lista aberta para discussão de temas relacionados ao SouJava Campinas. Se inscreva pelo link: <a href="https://soujava.groups.io/g/noticias-campinas/" target="_blank" rel="noopener noreferrer">https://soujava.groups.io/g/noticias-campinas/</a>)</li>
 
 
 
-<li>Quer falar com a organização do SouJava Campinas JUG? Envie um e-mail para: <a href="/cdn-cgi/l/email-protection#68071a0f09060112090b0907450b0905180106091b281b071d02091e09460f1a071d181b460107" target="_blank" rel="noopener noreferrer"><span class="__cf_email__" data-cfemail="fb94899c9a9592819a989a94d6989a968b92959a88bb88948e919a8d9ad59c89948e8b88d59294">[email protected]</span></a></li>
+<li>Quer falar com a organização do SouJava Campinas JUG? Envie um e-mail para: <a href="mailto:organizacao-campinas@soujava.groups.io">organizacao-campinas@soujava.groups.io</a></li>
 </ul>
 
 
@@ -99,7 +99,7 @@ Atual organizador do SouJava Campinas JUG:
 
 
 <ul class="wp-block-list">
-<li>Cesar Augusto Nogueira (<a href="/cdn-cgi/l/email-protection#07646274667569686072626e75663635363747606a666e6b2964686a" target="_blank" rel="noopener noreferrer"><span class="__cf_email__" data-cfemail="91f2f4e2f0e3fffef6e4f4f8e3f0a0a3a0a1d1f6fcf0f8fdbff2fefc">[email protected]</span></a>)</li>
+<li>Cesar Augusto Nogueira (<a href="mailto:cesarnogueira1210@gmail.com">cesarnogueira1210@gmail.com</a>)</li>
 </ul>
 
 ---

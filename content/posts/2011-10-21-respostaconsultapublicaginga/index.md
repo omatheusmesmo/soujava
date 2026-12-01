@@ -25,4 +25,4 @@ Atenciosamente,<br>
 Presidência do SOUJava
 
 
-<h6>enviado para o Ministério do Desenvolvimento, Indústria e Comércio Exterior  (e-mail: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="80e3e7e9e3e5c0ede4e9e3aee7eff6aee2f2">[email protected]</a>) no dia 20/10/2011.</h6>
+<h6>enviado para o Ministério do Desenvolvimento, Indústria e Comércio Exterior  (e-mail: <a href="mailto:cgice@mdic.gov.br">cgice@mdic.gov.br</a>) no dia 20/10/2011.</h6>

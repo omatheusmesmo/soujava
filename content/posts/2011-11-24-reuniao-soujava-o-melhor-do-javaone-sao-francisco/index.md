@@ -15,7 +15,7 @@ layout: post
 
 Na próxima quita-feira, dia 24/novembro, o SouJava realizará uma reunião com algumas das pessoas que foram ao <a title="Site do evento" href="http://www.oracle.com/javaone/index.html" target="_blank" rel="noopener">JavaOne</a> em São Francisco em Setembro, com o intuito de apresentar  o melhor que foi visto por lá.<br>
 Na Bélgica, entre os dias 14 e 18 deste mês ocorreu a 10a. edição do <a title="Site do evento" href="http://www.devoxx.com/" target="_blank" rel="noopener">Devoxx</a>, evento que  teve a participação de alguns brazucas, e também será apresentado um pouco do que foi visto por lá.<br>
-Faça sua inscrição <a title="Inscreva-se" href="//docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">aqui</a>.<br>
+Faça sua inscrição <a title="Inscreva-se" href="https://docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">aqui</a>.<br>
 <strong>O Melhor do JavaOne São Francisco</strong>
 
 
@@ -48,7 +48,7 @@ Quinta-feira, dia 24/novembro/11   das 19hs às 22hs
 </ul>
 <p style="padding-left:60px;"><strong>Senha</strong> soujava</p>
 <h4>Inscrição:</h4>
-Preencha o <a title="Inscreva-se" href="//docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">formulário de inscrição</a>.<br>
+Preencha o <a title="Inscreva-se" href="https://docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">formulário de inscrição</a>.<br>
 O SouJava está no <a title="Página do SouJava no Facebook" href="https://facebook.com/soujava" target="_blank" rel="noopener">Facebook</a>. Acompanhe o <a title="Twitter do SouJava" href="https://twitter.com/soujava" target="_blank" rel="noopener">Twitter do @SouJava</a>
 
 

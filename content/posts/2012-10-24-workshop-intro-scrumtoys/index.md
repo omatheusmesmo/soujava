@@ -13,7 +13,7 @@ layout: post
 ---
 
 Nesta quinta-feira (25/10) a partir das 19:30 acontecerá um workshop, via web, de introdução ao projeto <a title="Scrum Toys - The JSF 2.0 Complete Sample Application" href="http://netbeans.org/kb/samples/scrum-toys.html" target="_blank" rel="noopener">ScrumToys</a>, este projeto é uma pequena aplicação Web implementada com os recursos do JavaServer Faces 2.0 do <strong>Java EE 6</strong> que foi incorporada à ferramenta NetBeans para demonstração das diversas funcionalidades do <strong>JSF</strong>.<br>
-O workshop é parte da iniciativa <a title="Adopt a JSR" href="/servicos/adopt-a-jsr/" target="_blank" rel="noopener">Adopt a JSR</a> promovida pelo <a title="Sobre" href="/sobre/" target="_blank" rel="noopener">SouJava</a>, e ao longo de uma hora e meia, serão apresentados detalhes da arquitetura interna, as principais funcionalidades demonstradas do JSF e como contribuir nas evoluções futuras deste projeto.
+O workshop é parte da iniciativa <a title="Adopt a JSR" href="/2011/11/17/adopt-a-jsr/" target="_blank" rel="noopener">Adopt a JSR</a> promovida pelo <a title="Sobre" href="/sobre/" target="_blank" rel="noopener">SouJava</a>, e ao longo de uma hora e meia, serão apresentados detalhes da arquitetura interna, as principais funcionalidades demonstradas do JSF e como contribuir nas evoluções futuras deste projeto.
 
 
 <div><b><a href="/wp-content/uploads/2012/10/scrum-thumb2-1.png"><img decoding="async" class="alignleft  wp-image-828" style="margin-left:5px;margin-right:5px;" title="ScrumToys" alt="ScrumToys" src="/wp-content/uploads/2012/10/scrum-thumb2-1.png" height="108" width="119"></a>Tema</b>: <b>Workshop de Introdução ao projeto ScrumToys</b></div>

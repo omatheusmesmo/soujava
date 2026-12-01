@@ -14,7 +14,7 @@ tags: adopt a jsr, google, iniciativa soujava, java community, java community pr
 layout: post
 ---
 
-O Programa criado pelo SouJava e London Java Community, O <a title="Adopt a JSR" href="/servicos/adopt-a-jsr/">Adopt a JSR</a> está a todo vapor, a idéia inicialmente proposta pelo JUG Brasileiro esta atravessando o mundo e nossos esforcos para atrair a atenção do publico estão dando cada vez mais resultados. Obrigado a todos os colaboradores do SouJava e também todos os leitores do nosso site que tem contribuido com a inciativa.<br>
+O Programa criado pelo SouJava e London Java Community, O <a title="Adopt a JSR" href="/2011/11/17/adopt-a-jsr/">Adopt a JSR</a> está a todo vapor, a idéia inicialmente proposta pelo JUG Brasileiro esta atravessando o mundo e nossos esforcos para atrair a atenção do publico estão dando cada vez mais resultados. Obrigado a todos os colaboradores do SouJava e também todos os leitores do nosso site que tem contribuido com a inciativa.<br>
 <img decoding="async" src="/wp-content/uploads/2012/03/adopt_a_jsr.png" alt="Adopt a JSR"><br>
 Hoje vamos aprensentar a JSR 357 – Social Media API.<br>
 Esta JSR esta causando grande polemica na comunidade e por isso resolvemos apresentar os fatos e abrir o topico para discução pois o SouJava vai enviar o seu voto dentro de poucos dias, e a sua opinião pode determinar o nosso voto.<br>
@@ -34,8 +34,8 @@ E você, o que você acha? Dentro de mais ou menos uma semana, o SouJava vai ter
 
 
 <h4>Quer participar ?</h4>
-Veja os detalhes na página <a title="Adopt a JSR" href="/servicos/adopt-a-jsr/">Adopt a JSR do SouJava</a>, se inscreva na <a href="http://java.net/projects/soujava/lists">lista de padronização</a>, escolha a JSR que mais interessa a você e preencha o <a title="Preencha o formulário de participação" href="https://docs.google.com/spreadsheet/viewform?hl=en_US&amp;formkey=dEdJY3pRNFVnRW5VbVFqTkM3UmVsTGc6MQ#gid=0" target="_blank" rel="noopener">formulário para participação</a>.<br>
-Veja também <a title="Adopt a JSR" href="/servicos/adopt-a-jsr/">quem já participa do JCP</a> representando a comunidade Java Brasileira!
+Veja os detalhes na página <a title="Adopt a JSR" href="/2011/11/17/adopt-a-jsr/">Adopt a JSR do SouJava</a>, se inscreva na <a href="http://java.net/projects/soujava/lists">lista de padronização</a>, escolha a JSR que mais interessa a você e preencha o <a title="Preencha o formulário de participação" href="https://docs.google.com/spreadsheet/viewform?hl=en_US&amp;formkey=dEdJY3pRNFVnRW5VbVFqTkM3UmVsTGc6MQ#gid=0" target="_blank" rel="noopener">formulário para participação</a>.<br>
+Veja também <a title="Adopt a JSR" href="/2011/11/17/adopt-a-jsr/">quem já participa do JCP</a> representando a comunidade Java Brasileira!
 
 
 <div>

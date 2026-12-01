@@ -52,7 +52,7 @@ Mais detalhes abaixo:
 <h4>Post no Blog do Reza Rahman com mais detalhes:</h4>
 <a href="http://blog.rahmannet.net/2017/01/jsf-23-public-review-starts-now.html" target="_blank" rel="noopener">http://blog.rahmannet.net/2017/01/jsf-23-public-review-starts-now.html</a><br>
 Tem dúvidas sobre como participar do Adopt a JSR? Veja esse post aqui no site do SouJava:<br>
-<a href="/servicos/adopt-a-jsr/" target="_blank" rel="noopener">/servicos/adopt-a-jsr/</a><br>
+<a href="/2011/11/17/adopt-a-jsr/" target="_blank" rel="noopener">/servicos/adopt-a-jsr/</a><br>
 Escolha uma ou mais JSR’s e divirta-se!
 
 

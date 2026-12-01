@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{#if page.title}{page.title} - {/if}SOUJava</title>
     <meta name="description" content="{page.description ?: 'Sociedade de Usuários da Tecnologia Java'}">
-    <link rel="stylesheet" href="/static/community.css">
+    <link rel="stylesheet" href="{site.url('/static/community.css')}">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap"
         rel="stylesheet">
@@ -16,13 +16,13 @@
     <header class="navbar">
         <div class="container nav-content">
             <div class="logo">
-                <a href="/">
-                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                <a href="{site.url('/')}">
+                    <img src="{site.url('/images/marca-soujava.jpg')}" alt="SOUJava Logo" />
                 </a>
             </div>
             <nav class="nav-links">
                 {#for item in cdi:menu.items}
-                <a href="{item.path}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
+                <a href="{site.url(item.path)}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
                     item.styleClass}class="{item.styleClass}" {/if}>{item.title}</a>
                 {/for}
             </nav>
@@ -43,21 +43,21 @@
                     </div>
                     {/if}
                 </header>
-                
+
                 {#let postImage=page.data.getString("image")}
                 {#if postImage}
                 <div class="post-image" style="margin-bottom: 2rem;">
-                    <img src="{postImage}" alt="{page.title}" style="max-width: 100%; height: auto; border-radius: 8px;" />
+                    <img src="{#if postImage.startsWith('/') || postImage.startsWith('http')}{site.url(postImage)}{#else}{page.url.resolve(postImage)}{/if}" alt="{page.title}" style="max-width: 100%; height: auto; border-radius: 8px;" />
                 </div>
                 {/if}
                 {/let}
-                
+
                 <div class="post-content">
                     {page.content.raw}
                 </div>
-                
+
                 <div style="margin-top: 3rem;">
-                    <a href="/posts" class="btn btn-secondary">&larr; Voltar para o Blog</a>
+                    <a href="{site.url('/posts')}" class="btn btn-secondary">&larr; Voltar para o Blog</a>
                 </div>
             </article>
         </div>

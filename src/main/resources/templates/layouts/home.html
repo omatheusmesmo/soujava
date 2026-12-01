@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{#if page.title}{page.title} - {/if}SOUJava</title>
     <meta name="description" content="{page.description ?: 'Sociedade de Usuários da Tecnologia Java'}">
-    <link rel="stylesheet" href="/static/community.css">
+    <link rel="stylesheet" href="{site.url('/static/community.css')}">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap"
         rel="stylesheet">
@@ -16,13 +16,13 @@
     <header class="navbar">
         <div class="container nav-content">
             <div class="logo">
-                <a href="/">
-                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                <a href="{site.url('/')}">
+                    <img src="{site.url('/images/marca-soujava.jpg')}" alt="SOUJava Logo" />
                 </a>
             </div>
             <nav class="nav-links">
                 {#for item in cdi:menu.items}
-                <a href="{item.path}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
+                <a href="{site.url(item.path)}" {#if item.target}target="{item.target}" rel="noopener noreferrer" {/if} {#if
                     item.styleClass}class="{item.styleClass}" {/if}>{item.title}</a>
                 {/for}
             </nav>
@@ -33,7 +33,7 @@
         <section class="hero">
             <div class="container hero-content">
                 <div class="hero-logo">
-                    <img src="/images/marca-soujava.jpg" alt="SOUJava Logo" />
+                    <img src="{site.url('/images/marca-soujava.jpg')}" alt="SOUJava Logo" />
                 </div>
                 <p class="hero-subtitle">A maior comunidade de usuários da tecnologia Java do Brasil. Venha fazer parte
                     deste ecossistema, aprender e impulsionar sua carreira para o futuro.</p>

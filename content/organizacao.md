@@ -11,7 +11,7 @@ Caso queira colaborar e fazer parte do movimento Java brasilieiro, venha partici
 
 
 <h2>Como participar da Reunião de Organização do SouJava</h2>
-<p style="padding-left:30px;">Em todas as reuniões utilizamos o canal de IRC <strong>#soujava</strong> no Freenode como ferramenta de apoio (<a href="/servicos/canal-irc-soujava/">Saiba como utilizar o IRC</a>).</p>
+<p style="padding-left:30px;">Em todas as reuniões utilizamos o canal de IRC <strong>#soujava</strong> no Freenode como ferramenta de apoio (<a href="/conecte-se/">Saiba como utilizar o IRC</a>).</p>
 Caso encontre algum problema ou sinta alguma dificuldade, procure pelos voluntários do SouJava via IRC e solicite um suporte. Você será muito bem acolhido.<br>
 OBS: Infelizmente tivemos que tirar a informação de como participar via telefone aqui do site, porque estava sendo abusada, e quase perdemos acesso ao nosso sistema… Para participar, entre no IRC (veja acima) que passamos as informações por la!
 

@@ -56,7 +56,7 @@ Conheça o Comitê Executivo do Java Community Process, grupo que guia a evoluç
 </ul>
 Mais:<br>
 <a title="Programação do JustJava" href="http://justjava.soujava.org.br/program" target="_blank" rel="noopener">Na programação do JustJava também tem JCP</a> (18 e 19/5)<br>
-<a title="JCP no soujava.org.br" href="/category/jcp/" target="_blank" rel="noopener">JCP no site do SouJava<br>
+<a title="JCP no soujava.org.br" href="/2023/04/27/what-is-the-java-community-process-jcp/" target="_blank" rel="noopener">JCP no site do SouJava<br>
 </a><a title="Executive Committee Info" href="http://jcp.org/en/participation/committee" target="_blank" rel="noopener">Comitê Executivo do Java Community Process<br>
 </a><a title="JCP no InfoQ.BR" href="http://www.infoq.com/br/search.action?queryString=jcp&amp;searchOrder=relevance&amp;search=jcp" target="_blank" rel="noopener">JCP no InfoQ.BR<br>
 </a><a title="Reunião do SouJava na IBM" href="/2012/05/14/reuniao-soujava-ibm/" target="_blank" rel="noopener">Reunião do SouJava na IBM falando sobre JCP</a> (17/5)<br>

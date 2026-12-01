@@ -51,10 +51,10 @@ layout: page
 
 
 
-<p class="has-black-color has-text-color has-link-color wp-elements-c7de8703a0242fe710445ef4299e8edc">Para parceirias, envie-nos um email para: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2f5c405a454e594e4d5c4d6f48424e4643014c4042">[email protected]</a> ou através das nossas redes sociais destacadas a cima.</p>
+<p class="has-black-color has-text-color has-link-color wp-elements-c7de8703a0242fe710445ef4299e8edc">Para parceirias, envie-nos um email para: <a href="mailto:soujavabsb@gmail.com">soujavabsb@gmail.com</a> ou através das nossas redes sociais destacadas a cima.</p>
 
 
 
 <!-- Elfsight Instagram Feed | Untitled Instagram Feed -->
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://elfsightcdn.com/platform.js" async></script>
+<script src="https://elfsightcdn.com/platform.js" async></script>
 <div class="elfsight-app-ee9159bf-27c0-4cf4-81f1-65de4c7490ee" data-elfsight-app-lazy></div>

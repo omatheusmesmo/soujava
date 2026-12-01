@@ -77,6 +77,6 @@ Essa palestra ira explorar essas novas possibilidades para o futuro do desenvolv
 </div>
 Para saber mais visite a pagina do evento em <a title="Jfokus" href="http://www.jfokus.se/" target="_blank" rel="noopener">http://www.jfokus.se/</a><br>
 <img decoding="async" src="http://www.jfokus.se/jfokus/images/banners/Jfokus2012_meetme_120x60.jpg" alt=""><br>
-OPORTUNIDADE: O SouJava vai dar dois ingressos para o Jfokus edicao 2012 na Suécia para os dois primeiros que enviarem email para <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3d495552505c4e13505259585358544e7d4e5248575c4b5c13524f5a135f4f">[email protected]</a> com o titulo Jfokus 2012 ingresso soujava.
+OPORTUNIDADE: O SouJava vai dar dois ingressos para o Jfokus edicao 2012 na Suécia para os dois primeiros que enviarem email para <a href="mailto:thomas.modeneis@soujava.org.br">thomas.modeneis@soujava.org.br</a> com o titulo Jfokus 2012 ingresso soujava.
 
 

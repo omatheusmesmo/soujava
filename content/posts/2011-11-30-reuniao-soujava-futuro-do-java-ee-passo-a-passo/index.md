@@ -13,7 +13,7 @@ layout: post
 ---
 
 Na próxima sexta-feira, dia 02/dezembro, o SouJava realizará uma reunião com a participação de Arun Gupta falando sobre o Futuro do Java Enterprise Passo-a-Passo.<br>
-Faça sua inscrição <a title="Inscreva-se" href="//docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">aqui</a>.
+Faça sua inscrição <a title="Inscreva-se" href="https://docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">aqui</a>.
 
 
 <h4>Java EE: Today (Live Coding with NetBeans) and Tomorrow (Standards-based PaaS)</h4>
@@ -39,11 +39,11 @@ Sexta-feira, dia 02/dezembro/11 das 19hs às 22hs
 <p style="padding-left:60px;"><a title="Veja o Mapa" href="https://maps.google.com.br/maps?q=Av.+Bernardino+de+Campos,+327+cj.+22&amp;ie=UTF8&amp;hnear=Av.+Bernardino+de+Campos,+327+-+Vila+Mariana,+S%C3%A3o+Paulo,+04004-050&amp;gl=br&amp;t=m&amp;z=16&amp;vpsrc=0" target="_blank" rel="noopener">Av. Bernardino de Campos, 327 cj. 22</a></p>
 <p style="padding-left:60px;">São Paulo,  próximo ao Metro Paraíso</p>
 <ul>
-<li><strong>Webcast <a title="Link do Webcast" href="/2011/11/30/reuniao-soujava-futuro-do-java-ee-passo-a-passo/bit.ly/uvFiaw" target="_blank" rel="noopener">bit.ly/uvFiaw</a> </strong></li>
+<li><strong>Webcast <a title="Link do Webcast" href="https://bit.ly/uvFiaw" target="_blank" rel="noopener">bit.ly/uvFiaw</a> </strong></li>
 </ul>
 <p style="padding-left:60px;">Senha: soujava</p>
 <h4>Inscrição:</h4>
-Preencha o <a title="Inscreva-se" href="//docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">formulário de inscrição</a>.<br>
+Preencha o <a title="Inscreva-se" href="https://docs.google.com/spreadsheet/viewform?hl=pt_BR&amp;formkey=dElSWV8ySEdJWHluZUt2NjRhYUpsTFE6MQ#gid=0" target="_blank" rel="noopener">formulário de inscrição</a>.<br>
 O SouJava está no <a title="Página do SouJava no Facebook" href="https://facebook.com/soujava" target="_blank" rel="noopener">Facebook</a>. Acompanhe o <a title="Twitter do SouJava" href="https://twitter.com/soujava" target="_blank" rel="noopener">Twitter do @SouJava</a>
 
 

@@ -20,7 +20,7 @@ Apos efetuar sua inscricao, (Em Breve) voce e sua dupla vao receber (cada um), u
 MAS Corra, pois os codigos sao validos somente ate o dia 25: NAO PRORROGAVEIS sob “nenhuma circunstancia”.<br>
 Visite o link com o tutorial para ativar o camping em dupla: http://blog.campus-party.com.br/tutorial-camping-duplo-provisorio<br>
 Para maiores informacoes visite o site da Campus-Party: http://www.campus-party.com.br/ .<br>
-Caso seu codigo esteja com problemas, ou para maiores detalhes referentes a sua inscricao por favor entre em contato com o Organizador e lider do SouJava: Bruno Souza, Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7b19090e15143b08140e111a0d1a5514091c551909">[email protected]</a>
+Caso seu codigo esteja com problemas, ou para maiores detalhes referentes a sua inscricao por favor entre em contato com o Organizador e lider do SouJava: Bruno Souza, Email: <a href="mailto:bruno@soujava.org.br">bruno@soujava.org.br</a>
 
 
 <div style="font-size:13px;padding:0 7px 7px 10px;"><span style="font-size:medium;"><span style="line-height:normal;">Obrigado pelo interesse, mas todas as vagas já foram ocupadas e para quem se inscreveu nos vemos na Campus Party 2013.</span></span></div>

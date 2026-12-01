@@ -80,7 +80,7 @@ Além disso, o Github do SouJava é uma ótima fonte de aprendizado! Já deu uma
 
 
 
-<ul class="wp-block-list"><li><strong>Corre no</strong> <strong>GitHub:</strong> <a href="https://github.com/soujava">https://github.com/soujava</a></li><li>Projeto ótimo para <strong>quem está começando</strong>: <a href="https://github.com/soujava/GlossarioJava">https://github.com/soujava/GlossarioJava</a></li><li>Como você pode se envolver nas <strong>melhorias do Java</strong>:  <a href="/servicos/adopt-a-jsr/">/servicos/adopt-a-jsr/</a></li></ul>
+<ul class="wp-block-list"><li><strong>Corre no</strong> <strong>GitHub:</strong> <a href="https://github.com/soujava">https://github.com/soujava</a></li><li>Projeto ótimo para <strong>quem está começando</strong>: <a href="https://github.com/soujava/GlossarioJava">https://github.com/soujava/GlossarioJava</a></li><li>Como você pode se envolver nas <strong>melhorias do Java</strong>:  <a href="/2011/11/17/adopt-a-jsr/">/servicos/adopt-a-jsr/</a></li></ul>
 
 
 <h2 class="wp-block-heading">E o que é um JUG?</h2>
